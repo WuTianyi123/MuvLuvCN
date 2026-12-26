@@ -1,0 +1,43 @@
+al_shell_suppression = {
+    name = E9_TRACK_AL_SHELL
+    background = "GFX_air_superiority_bg"
+    icon = "GFX_doctrine_milestone_fighter_air"
+    icon_frame = "GFX_doctrine_decor_air"
+    mastery = {
+        multiplier = 3.0
+        equipment = { fighter }
+    }
+}
+
+close_air_support = {
+    name = E9_TRACK_CLOSE_AIR_SUPPORT
+    background = "GFX_battlefield_destruction_bg"
+    icon = "GFX_doctrine_milestone_striker_air"
+    icon_frame = "GFX_doctrine_decor_air"
+    mastery = {
+        multiplier = 3.0
+        equipment = { cas }
+    }
+}
+
+strategic_bombardment = {
+    name = E9_TRACK_STRATEGIC_BOMBARDMENT
+    background = "GFX_strategic_destruction_bg"
+    icon = "GFX_doctrine_milestone_heavy_air"
+    icon_frame = "GFX_doctrine_decor_air"
+    mastery = {
+        multiplier = 3.0
+        equipment = { strategic_bomber }
+    }
+}
+
+air_command = {
+    name = E9_TRACK_AIR_COMMAND
+    background = "GFX_operational_destruction_bg"
+    icon = "GFX_doctrine_milestone_medium_air"
+    icon_frame = "GFX_doctrine_decor_air"
+    mastery = {
+        multiplier = 1.0
+        equipment = { fighter cas strategic_bomber }
+    }
+}

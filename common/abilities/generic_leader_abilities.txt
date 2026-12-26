@@ -41,28 +41,28 @@ ability = {
 						}
 					}
 				}
-				add_temporary_buff_to_units = {
-					combat_offense = 0.2
-					combat_breakthrough = 0.25
-					org_damage_multiplier = -1
-					str_damage_multiplier = 0.8
-					war_support_reduction_on_damage = 0.1
-					cannot_retreat_while_attacking = 1
-					days = 7					#10
-					tooltip = ABILITY_FORCE_ATTACK_TOOLTIP
-				}
+#				add_temporary_buff_to_units = {
+#					combat_offense = 0.2
+#					combat_breakthrough = 0.25
+#					org_damage_multiplier = -1
+#					str_damage_multiplier = 0.8
+#					war_support_reduction_on_damage = 0.1
+#					cannot_retreat_while_attacking = 1
+#					days = 7					#10
+#					tooltip = ABILITY_FORCE_ATTACK_TOOLTIP
+#				}
 			}
 			else = {
-				add_temporary_buff_to_units = {
-					combat_offense = 0.4
-					combat_breakthrough = 0.5
-					org_damage_multiplier = -1
-					str_damage_multiplier = 1.1
-					war_support_reduction_on_damage = 0.2
-					cannot_retreat_while_attacking = 1
-					days = 7					#10
-					tooltip = ABILITY_FORCE_ATTACK_TOOLTIP
-				}
+#				add_temporary_buff_to_units = {
+#					combat_offense = 0.4
+#					combat_breakthrough = 0.5
+#					org_damage_multiplier = -1
+#					str_damage_multiplier = 1.1
+#					war_support_reduction_on_damage = 0.2
+#					cannot_retreat_while_attacking = 1
+#					days = 7					#10
+#					tooltip = ABILITY_FORCE_ATTACK_TOOLTIP
+#				}
 			}
 		}
 	}
@@ -84,16 +84,16 @@ ability = {
 		cost = 0.32
 		duration = 168
 		one_time_effect = {
-			add_temporary_buff_to_units = {
-				combat_defense = 0.2
-				combat_entrenchment = 0.25
-				org_damage_multiplier = -1
-				str_damage_multiplier = 0.8
-				war_support_reduction_on_damage = 0.1
-				cannot_retreat_while_defending = 1
-				days = 7				#10
-				tooltip = ABILITY_LAST_STAND_TOOLTIP
-			}
+#			add_temporary_buff_to_units = {
+#				combat_defense = 0.2
+#				combat_entrenchment = 0.25
+#				org_damage_multiplier = -1
+#				str_damage_multiplier = 0.8
+#				war_support_reduction_on_damage = 0.1
+#				cannot_retreat_while_defending = 1
+#				days = 7				#10
+#				tooltip = ABILITY_LAST_STAND_TOOLTIP
+#			}
 		}
 		ai_will_do = {
 			factor = -1
@@ -200,7 +200,7 @@ ability = {
 			is_border_war = no
 		}
 		unit_modifiers = {
-			paratrooper_count_per_plane = 1
+#			paratrooper_count_per_plane = 1
 			paradrop_organization_factor = 2
 			paratrooper_aa_defense = 0.5
 		}

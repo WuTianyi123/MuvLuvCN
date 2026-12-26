@@ -10,6 +10,7 @@
 # protect
 # influence
 H03_defend_doctrine = {
+	abort = { always = no }
 	enable = {
 		original_tag = H03
 		date > 1998.12.31

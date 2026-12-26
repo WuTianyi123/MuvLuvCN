@@ -86,13 +86,13 @@ SOV_morozov_design_bureau_organization = {
 			}
 			AND = {
 				OR = {
-					is_literally_china = yes
+#					is_literally_china = yes
 					tag = MAN
 					tag = MEN
 				} 
 				has_dlc = "Waking the Tiger"
 			}
-			NOR_AAT = yes
+#			NOR_AAT = yes
 		}
 	}
 
@@ -640,7 +640,7 @@ SOV_rubin_design_bureau_organization = {
 				tag = ETH 
 				has_dlc = "By Blood Alone"
 			}
-			NOR_AAT = yes
+#			NOR_AAT = yes
 		}
 	}
 
@@ -1884,7 +1884,7 @@ SOV_gaz_organization = {
 				tag = ETH 
 				has_dlc = "By Blood Alone"
 			}
-			NOR_AAT = yes
+#			NOR_AAT = yes
 		}
 	}
 

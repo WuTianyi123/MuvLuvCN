@@ -1,5 +1,6 @@
 #限制人类国家远征军
 send_volunteers_limiter = {
+	abort = { always = no }
 	enable = {
 		is_ai = yes
 		has_war = yes
@@ -61,6 +62,7 @@ send_volunteers_limiter = {
 
 #减少卫戍部队
 decrease_garrison = {
+	abort = { always = no }
 	enable = {
 		is_ai = yes
 		has_war = yes

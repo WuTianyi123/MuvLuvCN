@@ -272,7 +272,7 @@ SWE_bofors_organization = {
 
 		all_parents = { generic_mio_trait_improved_hydraulic_recoil_system }
 		available = {
-			SWE = { has_completed_focus = SWE_bofors_fly_swatter }
+#			SWE = { has_completed_focus = SWE_bofors_fly_swatter }
 		}
 
 		limit_to_equipment_type = {
@@ -295,7 +295,7 @@ SWE_bofors_organization = {
 
 		all_parents = { generic_mio_trait_improved_hydraulic_recoil_system }
 		available = {
-			SWE = { has_completed_focus = SWE_bofors_anti_tank_gun }
+#			SWE = { has_completed_focus = SWE_bofors_anti_tank_gun }
 		}
 
 		limit_to_equipment_type = {
@@ -323,7 +323,7 @@ SWE_bofors_organization = {
 
 		all_parents = { generic_mio_trait_sliding_breech_block }
 		available = {
-			SWE = { has_completed_focus = SWE_defense_in_depth }
+#			SWE = { has_completed_focus = SWE_defense_in_depth }
 		}
 
 		equipment_bonus = {

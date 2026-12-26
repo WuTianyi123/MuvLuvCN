@@ -10,6 +10,7 @@
 # protect
 # influence
 SOV_area_priority = {
+	abort = { always = no }
 	enable = {
 		original_tag = SOV
 		date > 1998.12.31
@@ -57,6 +58,7 @@ SOV_area_priority = {
 }
 
 SOV_defend_doctrin = {
+	abort = { always = no }
 	enable = {
 		original_tag = SOV
 		date > 1998.12.31
@@ -124,6 +126,7 @@ SOV_defend_doctrin = {
 }
 
 SOV_strategic_plan = {
+	abort = { always = no }
 	enable = {
 		tag = SOV
 		date > 1998.12.31

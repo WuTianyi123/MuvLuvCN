@@ -10,6 +10,7 @@
 # protect
 # influence
 CAN_area_priority = {
+	abort = { always = no }
 	enable = {
 		original_tag = CAN
 		date > 1998.12.31
@@ -57,6 +58,7 @@ CAN_area_priority = {
 }
 
 CAN_defend_doctrin = {
+	abort = { always = no }
 	enable = {
 		original_tag = CAN
 		date > 1998.12.31
@@ -89,6 +91,7 @@ CAN_defend_doctrin = {
 }
 
 CAN_strategic_plan = {
+	abort = { always = no }
 	enable = {
 		tag = CAN
 		date > 1998.12.31

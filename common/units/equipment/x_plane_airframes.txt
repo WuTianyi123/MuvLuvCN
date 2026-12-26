@@ -188,7 +188,7 @@ equipments = {
 		reliability = 0.99
 		manpower = 0
 		fuel_consumption = 1
-		ai_factor = -100
+#		ai_factor = -100
 	}
 	MVLV_AL_shell_equipment_1 = {
 		year = 1974
@@ -230,7 +230,7 @@ equipments = {
 		}
 		manpower = 1
 		fuel_consumption = 0
-		ai_factor = -100
+#		ai_factor = -100
 	}
 	CAS_equipment_1 = {
 		year = 1936
@@ -270,7 +270,7 @@ equipments = {
 		reliability = 0.8
 		manpower = 20
 		fuel_consumption = 0.26
-		ai_factor = -100
+#		ai_factor = -100
 	}
 	CAS_equipment_2 = {
 		year = 1940
@@ -311,6 +311,6 @@ equipments = {
 		reliability = 0.8
 		manpower = 20
 		fuel_consumption = 0.26
-		ai_factor = -100
+#		ai_factor = -100
 	}
 }

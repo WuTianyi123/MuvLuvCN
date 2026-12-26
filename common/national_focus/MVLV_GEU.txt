@@ -18,7 +18,7 @@ focus_tree = {
 		icon = GFX_goal_generic_major_war
 		available = {
 		}
-		will_lead_to_war_with = IRQ
+#		will_lead_to_war_with = IRQ
 		x = 3
 		y = 0
 		cost = 4

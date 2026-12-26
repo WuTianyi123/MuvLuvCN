@@ -1,4 +1,5 @@
 human_avoid_naval_invasion = {
+	abort = { always = no }
 	enable = {
 		date > 1998.12.31
 		has_war = yes
@@ -13,7 +14,7 @@ human_avoid_naval_invasion = {
 		value = -10
 	}
 	ai_strategy = {
-		type = naval_invasion_supremacy_weight
+#		type = naval_invasion_supremacy_weight
 		value = -10
 	}
 }

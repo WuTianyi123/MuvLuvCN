@@ -1,7 +1,5 @@
 tsf_role = {
-	roles = {
-		tsf
-	}
+	role = tsf
 	upgrade_prio = {
 		factor = 1
 	}
@@ -33,22 +31,22 @@ tsf_role = {
 		H25
 		H26
 	}
-	match_to_count = 0.6
+#	match_to_count = 0.6
 	tsf_wing = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.01
-		}
+#		production_prio = {
+#			factor = 0.01
+#		}
 		# TEMPLATE
-		target_width = 20
-		width_weight = 1
-		column_swap_factor = 1.5
+#		target_width = 20
+#		width_weight = 1
+#		column_swap_factor = 1.5
 		reinforce_prio = 2
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_tsf_battalion = 10
 			}
@@ -58,16 +56,14 @@ tsf_role = {
 				field_hospital = 1
 			}
 		}
-		allowed_types = {
-			MVLV_tsf_battalion
-		}
+#		allowed_types = {
+#			MVLV_tsf_battalion
+#		}
 	}
 }
 
 infantry_brigade_rocket = {
-	roles = {
-		infantry_brigade_rocket
-	}
+	role = infantry_brigade_rocket
 	upgrade_prio = {
 		factor = 1
 	}
@@ -99,22 +95,22 @@ infantry_brigade_rocket = {
 		H25
 		H26
 	}
-	match_to_count = 0.6
+#	match_to_count = 0.6
 	infantry_brigade_rocket_template = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.01
-		}
+#		production_prio = {
+#			factor = 0.01
+#		}
 		# TEMPLATE
-		target_width = 22
-		width_weight = 1
-		column_swap_factor = 1.5
+#		target_width = 22
+#		width_weight = 1
+#		column_swap_factor = 1.5
 		reinforce_prio = 2
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				infantry = 8
 				rocket_artillery_brigade = 2
@@ -127,17 +123,15 @@ infantry_brigade_rocket = {
 				artillery = 1
 			}
 		}
-		allowed_types = {
-			infantry
-			rocket_artillery_brigade
-		}
+#		allowed_types = {
+#			infantry
+#			rocket_artillery_brigade
+#		}
 	}
 }
 
 infantry_division_rocket = {
-	roles = {
-		infantry_division_rocket
-	}
+	role = infantry_division_rocket
 	upgrade_prio = {
 		factor = 1
 	}
@@ -169,22 +163,22 @@ infantry_division_rocket = {
 		H25
 		H26
 	}
-	match_to_count = 0.6
+#	match_to_count = 0.6
 	infantry_division_rocket_template = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.01
-		}
+#		production_prio = {
+#			factor = 0.01
+#		}
 		# TEMPLATE
-		target_width = 44
-		width_weight = 1
-		column_swap_factor = 1.5
+#		target_width = 44
+#		width_weight = 1
+#		column_swap_factor = 1.5
 		reinforce_prio = 2
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				infantry = 16
 				rocket_artillery_brigade = 4
@@ -197,17 +191,15 @@ infantry_division_rocket = {
 				field_hospital = 1
 			}
 		}
-		allowed_types = {
-			infantry
-			rocket_artillery
-		}
+#		allowed_types = {
+#			infantry
+#			rocket_artillery
+#		}
 	}
 }
 
 infantry_brigade_artillery = {
-	roles = {
-		infantry_brigade_artillery
-	}
+	role = infantry_brigade_artillery
 	upgrade_prio = {
 		factor = 1
 	}
@@ -239,22 +231,22 @@ infantry_brigade_artillery = {
 		H25
 		H26
 	}
-	match_to_count = 0.6
+#	match_to_count = 0.6
 	infantry_brigade_artillery_template = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.01
-		}
+#		production_prio = {
+#			factor = 0.01
+#		}
 		# TEMPLATE
-		target_width = 22
-		width_weight = 1
-		column_swap_factor = 1.5
+#		target_width = 22
+#		width_weight = 1
+#		column_swap_factor = 1.5
 		reinforce_prio = 2
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				infantry = 8
 				artillery_brigade = 2
@@ -267,17 +259,15 @@ infantry_brigade_artillery = {
 				artillery = 1
 			}
 		}
-		allowed_types = {
-			infantry
-			artillery_brigade
-		}
+#		allowed_types = {
+#			infantry
+#			artillery_brigade
+#		}
 	}
 }
 
 infantry_division_artillery = {
-	roles = {
-		infantry_division_artillery
-	}
+	role = infantry_division_artillery
 	upgrade_prio = {
 		factor = 1
 	}
@@ -309,22 +299,22 @@ infantry_division_artillery = {
 		H25
 		H26
 	}
-	match_to_count = 0.6
+#	match_to_count = 0.6
 	infantry_division_artillery_template = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.01
-		}
+#		production_prio = {
+#			factor = 0.01
+#		}
 		# TEMPLATE
-		target_width = 44
-		width_weight = 1
-		column_swap_factor = 1.5
+#		target_width = 44
+#		width_weight = 1
+#		column_swap_factor = 1.5
 		reinforce_prio = 2
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				infantry = 16
 				artillery_brigade = 4
@@ -337,17 +327,15 @@ infantry_division_artillery = {
 				field_hospital = 1
 			}
 		}
-		allowed_types = {
-			infantry
-			artillery_brigade
-		}
+#		allowed_types = {
+#			infantry
+#			artillery_brigade
+#		}
 	}
 }
 
 armor_brigade_rocket = {
-	roles = {
-		armor_brigade_rocket
-	}
+	role = armor_brigade_rocket
 	upgrade_prio = {
 		factor = 1
 	}
@@ -379,22 +367,22 @@ armor_brigade_rocket = {
 		H25
 		H26
 	}
-	match_to_count = 0.6
+#	match_to_count = 0.6
 	armor_brigade_rocket_template = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.01
-		}
+#		production_prio = {
+#			factor = 0.01
+#		}
 		# TEMPLATE
-		target_width = 22
-		width_weight = 1
-		column_swap_factor = 1.5
+#		target_width = 22
+#		width_weight = 1
+#		column_swap_factor = 1.5
 		reinforce_prio = 2
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_combined_arms_battalion = 8
 				rocket_artillery_brigade = 2
@@ -407,17 +395,15 @@ armor_brigade_rocket = {
 				artillery = 1
 			}
 		}
-		allowed_types = {
-			MVLV_combined_arms_battalion
-			rocket_artillery_brigade
-		}
+#		allowed_types = {
+#			MVLV_combined_arms_battalion
+#			rocket_artillery_brigade
+#		}
 	}
 }
 
 armor_division_rocket = {
-	roles = {
-		armor_division_rocket
-	}
+	role = armor_division_rocket
 	upgrade_prio = {
 		factor = 1
 	}
@@ -449,22 +435,22 @@ armor_division_rocket = {
 		H25
 		H26
 	}
-	match_to_count = 0.6
+#	match_to_count = 0.6
 	armor_division_rocket_template = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.01
-		}
+#		production_prio = {
+#			factor = 0.01
+#		}
 		# TEMPLATE
-		target_width = 44
-		width_weight = 1
-		column_swap_factor = 1.5
+#		target_width = 44
+#		width_weight = 1
+#		column_swap_factor = 1.5
 		reinforce_prio = 2
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_combined_arms_battalion = 16
 				rocket_artillery_brigade = 4
@@ -477,17 +463,15 @@ armor_division_rocket = {
 				field_hospital = 1
 			}
 		}
-		allowed_types = {
-			MVLV_combined_arms_battalion
-			rocket_artillery_brigade
-		}
+#		allowed_types = {
+#			MVLV_combined_arms_battalion
+#			rocket_artillery_brigade
+#		}
 	}
 }
 
 armor_brigade_artillery = {
-	roles = {
-		armor_brigade_artillery
-	}
+	role = armor_brigade_artillery
 	upgrade_prio = {
 		factor = 1
 	}
@@ -519,22 +503,22 @@ armor_brigade_artillery = {
 		H25
 		H26
 	}
-	match_to_count = 0.6
+#	match_to_count = 0.6
 	armor_brigade_artillery_template = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.01
-		}
+#		production_prio = {
+#			factor = 0.01
+#		}
 		# TEMPLATE
-		target_width = 22
-		width_weight = 1
-		column_swap_factor = 1.5
+#		target_width = 22
+#		width_weight = 1
+#		column_swap_factor = 1.5
 		reinforce_prio = 2
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_combined_arms_battalion = 8
 				artillery_brigade = 2
@@ -547,17 +531,15 @@ armor_brigade_artillery = {
 				artillery = 1
 			}
 		}
-		allowed_types = {
-			MVLV_combined_arms_battalion
-			artillery_brigade
-		}
+#		allowed_types = {
+#			MVLV_combined_arms_battalion
+#			artillery_brigade
+#		}
 	}
 }
 
 armor_division_artillery = {
-	roles = {
-		armor_division_artillery
-	}
+	role = armor_division_artillery
 	upgrade_prio = {
 		factor = 1
 	}
@@ -589,22 +571,22 @@ armor_division_artillery = {
 		H25
 		H26
 	}
-	match_to_count = 0.6
+#	match_to_count = 0.6
 	armor_division_artillery_template = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.01
-		}
+#		production_prio = {
+#			factor = 0.01
+#		}
 		# TEMPLATE
-		target_width = 44
-		width_weight = 1
-		column_swap_factor = 1.5
+#		target_width = 44
+#		width_weight = 1
+#		column_swap_factor = 1.5
 		reinforce_prio = 2
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_combined_arms_battalion = 16
 				artillery_brigade = 4
@@ -617,17 +599,15 @@ armor_division_artillery = {
 				field_hospital = 1
 			}
 		}
-		allowed_types = {
-			MVLV_combined_arms_battalion
-			artillery_brigade
-		}
+#		allowed_types = {
+#			MVLV_combined_arms_battalion
+#			artillery_brigade
+#		}
 	}
 }
 
 gunship = {
-	roles = {
-		gunship
-	}
+	role = gunship
 	upgrade_prio = {
 		factor = 1
 	}
@@ -659,22 +639,22 @@ gunship = {
 		H25
 		H26
 	}
-	match_to_count = 0.6
+#	match_to_count = 0.6
 	gunship_template = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.01
-		}
+#		production_prio = {
+#			factor = 0.01
+#		}
 		# TEMPLATE
-		target_width = 22
-		width_weight = 1
-		column_swap_factor = 1.5
+#		target_width = 22
+#		width_weight = 1
+#		column_swap_factor = 1.5
 		reinforce_prio = 2
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				light_armor = 22
 			}
@@ -686,16 +666,14 @@ gunship = {
 				artillery = 1
 			}
 		}
-		allowed_types = {
-			light_armor
-		}
+#		allowed_types = {
+#			light_armor
+#		}
 	}
 }
 
 diver = {
-	roles = {
-		diver
-	}
+	role = diver
 	upgrade_prio = {
 		factor = 1
 	}
@@ -727,22 +705,22 @@ diver = {
 		H25
 		H26
 	}
-	match_to_count = 0.6
+#	match_to_count = 0.6
 	diver_template = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.01
-		}
+#		production_prio = {
+#			factor = 0.01
+#		}
 		# TEMPLATE
-		target_width = 20
-		width_weight = 1
-		column_swap_factor = 1.5
+#		target_width = 20
+#		width_weight = 1
+#		column_swap_factor = 1.5
 		reinforce_prio = 2
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				paratrooper = 10
 			}
@@ -752,8 +730,8 @@ diver = {
 				field_hospital = 1
 			}
 		}
-		allowed_types = {
-			paratrooper
-		}
+#		allowed_types = {
+#			paratrooper
+#		}
 	}
 }

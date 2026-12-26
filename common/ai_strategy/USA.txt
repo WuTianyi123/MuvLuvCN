@@ -11,6 +11,7 @@
 # influence
 
 USA_area_priority = {
+	abort = { always = no }
 	enable = {
 		original_tag = USA
 		date > 1998.12.31
@@ -66,6 +67,7 @@ USA_area_priority = {
 }
 
 USA_defend_doctrin = {
+	abort = { always = no }
 	enable = {
 		original_tag = USA
 		date > 1998.12.31
@@ -93,6 +95,7 @@ USA_defend_doctrin = {
 }
 
 USA_strategic_plan = {
+	abort = { always = no }
 	enable = {
 		tag = USA
 		date > 1998.12.31

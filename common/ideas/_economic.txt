@@ -107,7 +107,7 @@ ideas = {
 						tag = USA
 						has_defensive_war = no
 					}
-					USA_congress_large_opposition = yes
+#					USA_congress_large_opposition = yes
 				}
 			}
 			cost = 150
@@ -169,7 +169,7 @@ ideas = {
 						tag = USA
 						has_defensive_war = no
 					}
-					USA_congress_large_opposition = yes
+#					USA_congress_large_opposition = yes
 				}
 			}
 			ai_will_do = {
@@ -236,7 +236,7 @@ ideas = {
 						tag = USA
 						has_defensive_war = no
 					}
-					USA_congress_large_opposition = yes
+#					USA_congress_large_opposition = yes
 				}
 			}
 			ai_will_do = {
@@ -279,7 +279,7 @@ ideas = {
 				}
 				modifier = {
 					factor = 0
-					has_stability < 80
+					has_stability < 0.8
 				}
 				modifier = {
 					# never take this if we are on low conscription laws for safety

@@ -1,0 +1,206 @@
+# E9 muvluvCN 1.20 doctrine subdoctrines - sea
+
+capital_battle_line = {
+    track = capital_ships
+    name = E9_SUB_CAPITAL_BATTLE_LINE_NAME
+    description = E9_SUB_CAPITAL_BATTLE_LINE_DESC
+    icon = GFX_doctrine_milestone_ships_naval
+    xp_cost = 100
+    xp_type = navy
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    navy_capital_ship_attack_factor = 0.05
+    navy_capital_ship_defence_factor = 0.05
+    rewards = {
+        E9R_E9_SEA_SUBDOCTRINES_0_1 = {
+            navy_capital_ship_attack_factor = 0.05
+        }
+        E9R_E9_SEA_SUBDOCTRINES_1_2 = {
+            navy_capital_ship_defence_factor = 0.05
+        }
+        E9R_E9_SEA_SUBDOCTRINES_2_3 = {
+            navy_anti_air_attack_factor = 0.05
+        }
+    }
+}
+
+shore_bombardment = {
+    track = capital_ships
+    name = E9_SUB_SHORE_BOMBARDMENT_NAME
+    description = E9_SUB_SHORE_BOMBARDMENT_DESC
+    icon = GFX_doctrine_milestone_ships_naval
+    xp_cost = 100
+    xp_type = navy
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    port_strike = 0.1
+    naval_strike_targetting_factor = 0.05
+    rewards = {
+        E9R_E9_SEA_SUBDOCTRINES_3_1 = {
+            port_strike = 0.1
+        }
+        E9R_E9_SEA_SUBDOCTRINES_4_2 = {
+            navy_capital_ship_attack_factor = 0.05
+        }
+        E9R_E9_SEA_SUBDOCTRINES_5_3 = {
+            naval_strike_targetting_factor = 0.05
+        }
+    }
+}
+
+carrier_strike_group = {
+    track = carriers
+    name = E9_SUB_CARRIER_STRIKE_GROUP_NAME
+    description = E9_SUB_CARRIER_STRIKE_GROUP_DESC
+    icon = GFX_doctrine_milestone_carriers_naval
+    xp_cost = 100
+    xp_type = navy
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    navy_carrier_air_attack_factor = 0.1
+    navy_carrier_air_agility_factor = 0.05
+    rewards = {
+        E9R_E9_SEA_SUBDOCTRINES_6_1 = {
+            navy_carrier_air_attack_factor = 0.05
+        }
+        E9R_E9_SEA_SUBDOCTRINES_7_2 = {
+            navy_carrier_air_agility_factor = 0.05
+        }
+        E9R_E9_SEA_SUBDOCTRINES_8_3 = {
+            sortie_efficiency = 0.05
+        }
+    }
+}
+
+fleet_air_defense = {
+    track = carriers
+    name = E9_SUB_FLEET_AIR_DEFENSE_NAME
+    description = E9_SUB_FLEET_AIR_DEFENSE_DESC
+    icon = GFX_doctrine_milestone_carriers_naval
+    xp_cost = 100
+    xp_type = navy
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    navy_anti_air_attack_factor = 0.05
+    navy_carrier_air_agility_factor = 0.05
+    rewards = {
+        E9R_E9_SEA_SUBDOCTRINES_9_1 = {
+            navy_anti_air_attack_factor = 0.05
+        }
+        E9R_E9_SEA_SUBDOCTRINES_10_2 = {
+            navy_carrier_air_agility_factor = 0.05
+        }
+        E9R_E9_SEA_SUBDOCTRINES_11_3 = {
+            carrier_capacity_penalty_reduction = 0.05
+        }
+    }
+}
+
+convoy_escort_doctrine = {
+    track = screens
+    name = E9_SUB_CONVOY_ESCORT_DOCTRINE_NAME
+    description = E9_SUB_CONVOY_ESCORT_DOCTRINE_DESC
+    icon = GFX_doctrine_milestone_screens_naval
+    xp_cost = 100
+    xp_type = navy
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    convoy_escort_efficiency = 0.1
+    convoy_retreat_speed = 0.1
+    rewards = {
+        E9R_E9_SEA_SUBDOCTRINES_12_1 = {
+            convoy_escort_efficiency = 0.1
+        }
+        E9R_E9_SEA_SUBDOCTRINES_13_2 = {
+            navy_anti_air_attack_factor = 0.05
+        }
+        E9R_E9_SEA_SUBDOCTRINES_14_3 = {
+            mines_sweeping_by_fleets_factor = 0.1
+        }
+    }
+}
+
+screen_umbrella = {
+    track = screens
+    name = E9_SUB_SCREEN_UMBRELLA_NAME
+    description = E9_SUB_SCREEN_UMBRELLA_DESC
+    icon = GFX_doctrine_milestone_screens_naval
+    xp_cost = 100
+    xp_type = navy
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    screening_efficiency = 0.05
+    navy_anti_air_attack_factor = 0.05
+    rewards = {
+        E9R_E9_SEA_SUBDOCTRINES_15_1 = {
+            screening_efficiency = 0.05
+        }
+        E9R_E9_SEA_SUBDOCTRINES_16_2 = {
+            navy_anti_air_attack_factor = 0.05
+        }
+        E9R_E9_SEA_SUBDOCTRINES_17_3 = {
+            naval_torpedo_damage_reduction_factor = 0.05
+        }
+    }
+}
+
+submarine_ambush = {
+    track = submarines
+    name = E9_SUB_SUBMARINE_AMBUSH_NAME
+    description = E9_SUB_SUBMARINE_AMBUSH_DESC
+    icon = GFX_doctrine_milestone_submarine_naval
+    xp_cost = 100
+    xp_type = navy
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    submarine = {
+        sub_attack = 0.1
+    }
+    naval_torpedo_reveal_chance_factor = -0.05
+    rewards = {
+        E9R_E9_SEA_SUBDOCTRINES_18_1 = {
+            submarine = {
+                sub_attack = 0.05
+            }
+        }
+        E9R_E9_SEA_SUBDOCTRINES_19_2 = {
+            naval_torpedo_reveal_chance_factor = -0.05
+        }
+        E9R_E9_SEA_SUBDOCTRINES_20_3 = {
+            naval_strike_targetting_factor = 0.05
+        }
+    }
+}
+
+submarine_deterrence = {
+    track = submarines
+    name = E9_SUB_SUBMARINE_DETERRENCE_NAME
+    description = E9_SUB_SUBMARINE_DETERRENCE_DESC
+    icon = GFX_doctrine_milestone_submarine_naval
+    xp_cost = 100
+    xp_type = navy
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    naval_torpedo_damage_reduction_factor = 0.05
+    naval_supply_consumption_factor = -0.05
+    rewards = {
+        E9R_E9_SEA_SUBDOCTRINES_21_1 = {
+            naval_torpedo_damage_reduction_factor = 0.05
+        }
+        E9R_E9_SEA_SUBDOCTRINES_22_2 = {
+            naval_supply_consumption_factor = -0.05
+        }
+        E9R_E9_SEA_SUBDOCTRINES_23_3 = {
+            sortie_efficiency = 0.05
+        }
+    }
+}
+

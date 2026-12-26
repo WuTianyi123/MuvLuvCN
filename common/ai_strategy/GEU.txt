@@ -10,6 +10,7 @@
 # protect
 # influence
 GEU_area_priority = {
+	abort = { always = no }
 	enable = {
 		original_tag = GEU
 		date > 1998.12.31
@@ -62,6 +63,7 @@ GEU_area_priority = {
 }
 
 GEU_defend_doctrin = {
+	abort = { always = no }
 	enable = {
 		original_tag = GEU
 		date > 1998.12.31
@@ -114,6 +116,7 @@ GEU_defend_doctrin = {
 }
 
 GEU_strategic_plan = {
+	abort = { always = no }
 	enable = {
 		tag = GEU
 		date > 1998.12.31

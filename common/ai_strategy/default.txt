@@ -14,6 +14,7 @@
 # contain
 # area_priority
 default_unit_production = {
+	abort = { always = no }
 	enable = {
 		NOT = {
 			is_in_faction_with = BET
@@ -27,6 +28,7 @@ default_unit_production = {
 }
 
 default_unit_production = {
+	abort = { always = no }
 	enable = {
 		always = yes
 		NOT = {
@@ -152,6 +154,7 @@ default_unit_production = {
 }
 
 default_role_ratios = {
+	abort = { always = no }
 	enable = {
 		NOT = {
 			has_dlc = "Man the Guns"
@@ -184,6 +187,7 @@ default_role_ratios = {
 }
 
 default_role_ratios = {
+	abort = { always = no }
 	enable = {
 		has_dlc = "Man the Guns"
 		NOT = {
@@ -355,6 +359,7 @@ ill_show_you_mine_2 = {
 }
 
 default_pp_spend_amount = {
+	abort = { always = no }
 	enable = {
 		always = yes
 		#BETA
@@ -604,6 +609,7 @@ DEFAULT_template_design = {
 }
 
 DEFAULT_template_design = {
+	abort = { always = no }
 	enable = {
 		NOT = {
 			OR = {

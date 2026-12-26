@@ -1,0 +1,93 @@
+sea_lane_defense = {
+    folder = naval
+    name = E9_GRAND_SEA_LANE_DEFENSE
+    description = E9_GRAND_SEA_LANE_DEFENSE_DESC
+    icon = GFX_doctrine_trade_interdiction_medium
+    available = {
+        NOT = { is_in_faction_with = BET }
+    }
+    visible = { always = yes }
+    xp_cost = 100
+    xp_type = navy
+    ai_will_do = { base = 1 }
+    tracks = {
+        capital_ships
+        carriers
+        screens
+        submarines
+    }
+    max_track_columns = 4
+    convoy_escort_efficiency = 0.15
+    navy_anti_air_attack_factor = 0.05
+    navy_max_range_factor = 0.05
+    convoy_retreat_speed = 0.1
+    milestones = {
+        { navy_capital_ship_defence_factor = 0.05 navy_anti_air_attack_factor = 0.05 }
+        { navy_carrier_air_agility_factor = 0.05 navy_carrier_air_attack_factor = 0.05 }
+        { convoy_escort_efficiency = 0.1 naval_torpedo_damage_reduction_factor = 0.05 }
+        { naval_torpedo_reveal_chance_factor = -0.05 naval_torpedo_damage_reduction_factor = 0.05 }
+    }
+}
+
+amphibious_projection = {
+    folder = naval
+    name = E9_GRAND_AMPHIBIOUS_PROJECTION
+    description = E9_GRAND_AMPHIBIOUS_PROJECTION_DESC
+    icon = GFX_doctrine_base_strike_medium
+    available = {
+        NOT = { is_in_faction_with = BET }
+    }
+    visible = { always = yes }
+    xp_cost = 100
+    xp_type = navy
+    ai_will_do = { base = 1 }
+    tracks = {
+        capital_ships
+        carriers
+        screens
+        submarines
+    }
+    max_track_columns = 4
+    sortie_efficiency = 0.1
+    naval_strike_targetting_factor = 0.05
+    navy_carrier_air_attack_factor = 0.05
+    navy_max_range_factor = 0.05
+    milestones = {
+        { navy_capital_ship_attack_factor = 0.05 port_strike = 0.1 }
+        { navy_carrier_air_attack_factor = 0.1 carrier_capacity_penalty_reduction = 0.05 }
+        { naval_strike_targetting_factor = 0.05 sortie_efficiency = 0.05 }
+        { submarine = { sub_attack = 0.05 } naval_strike_targetting_factor = 0.05 }
+    }
+}
+
+coastal_denial = {
+    folder = naval
+    name = E9_GRAND_COASTAL_DENIAL
+    description = E9_GRAND_COASTAL_DENIAL_DESC
+    icon = GFX_doctrine_fleet_in_being_medium
+    available = {
+        NOT = { is_in_faction_with = BET }
+    }
+    visible = { always = yes }
+    xp_cost = 100
+    xp_type = navy
+    ai_will_do = { base = 1 }
+    tracks = {
+        capital_ships
+        carriers
+        screens
+        submarines
+    }
+    max_track_columns = 4
+    mines_planting_by_fleets_factor = 0.2
+    navy_capital_ship_defence_factor = 0.1
+    navy_anti_air_attack_factor = 0.05
+    naval_torpedo_damage_reduction_factor = 0.05
+    milestones = {
+        { navy_capital_ship_attack_factor = 0.05 naval_strike_targetting_factor = 0.05 }
+        { navy_anti_air_attack_factor = 0.05 navy_carrier_air_agility_factor = 0.05 }
+        { screening_efficiency = 0.05 navy_anti_air_attack_factor = 0.05 }
+        { naval_torpedo_reveal_chance_factor = -0.05 submarine = { sub_attack = 0.05 } }
+    }
+}
+

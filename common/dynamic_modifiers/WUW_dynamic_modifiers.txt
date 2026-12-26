@@ -208,7 +208,7 @@ AUS_farr = {
 	icon = GFX_idea_AUS_farr
 	stability_factor = AUS_farr_stability_factor
 	democratic_drift = AUS_farr_democratic_drift
-	political_advisor_cost_factor = AUS_farr_political_advisor_cost_factor
+#	political_advisor_cost_factor = AUS_farr_political_advisor_cost_factor
 	political_power_factor = AUS_farr_political_power_factor
 	economy_cost_factor = AUS_farr_economy_cost_factor
 	mobilization_laws_cost_factor = AUS_farr_mobilization_laws_cost_factor
@@ -242,7 +242,7 @@ AUS_austromarxism = {
 	communism_drift = AUS_austromarxism_communism_support
 	democratic_drift = AUS_austromarxism_democratic_support
 	industrial_capacity_factory = AUS_austromarxism_industrial_capacity_factory
-	theorist_cost_factor = AUS_austromarxism_theorist_cost_factor
+#	theorist_cost_factor = AUS_austromarxism_theorist_cost_factor
 	high_command_cost_factor = AUS_austromarxism_high_command_cost_factor
 	party_popularity_stability_factor = AUS_austromarxism_party_popularity_stability_factor
 	production_speed_industrial_complex_factor = AUS_austromarxism_production_speed_industrial_complex_factor
@@ -271,7 +271,7 @@ AUS_austrostalinism = {
 	communism_drift = AUS_austromarxism_communism_support
 	democratic_drift = AUS_austromarxism_democratic_support
 	industrial_capacity_factory = AUS_austromarxism_industrial_capacity_factory
-	theorist_cost_factor = AUS_austromarxism_theorist_cost_factor
+#	theorist_cost_factor = AUS_austromarxism_theorist_cost_factor
 	high_command_cost_factor = AUS_austromarxism_high_command_cost_factor
 	party_popularity_stability_factor = AUS_austromarxism_party_popularity_stability_factor
 	production_speed_industrial_complex_factor = AUS_austromarxism_production_speed_industrial_complex_factor
@@ -300,7 +300,7 @@ AUS_austrotrotskyism = {
 	communism_drift = AUS_austromarxism_communism_support
 	democratic_drift = AUS_austromarxism_democratic_support
 	industrial_capacity_factory = AUS_austromarxism_industrial_capacity_factory
-	theorist_cost_factor = AUS_austromarxism_theorist_cost_factor
+#	theorist_cost_factor = AUS_austromarxism_theorist_cost_factor
 	high_command_cost_factor = AUS_austromarxism_high_command_cost_factor
 	party_popularity_stability_factor = AUS_austromarxism_party_popularity_stability_factor
 	production_speed_industrial_complex_factor = AUS_austromarxism_production_speed_industrial_complex_factor
@@ -772,7 +772,7 @@ GER_wunderwaffen_modifier = { #Wunderwaffen NS
 	sp_nuclear_warheads_speed_factor = GER_wunderwaffen_sp_nuclear_warheads_speed_factor
 	sp_nuclear_bomb_speed_factor = GER_wunderwaffen_sp_nuclear_bomb_speed_factor
 	production_speed_nuclear_reactor_factor = GER_wunderwaffen_production_speed_nuclear_reactor_factor
-	production_speed_nuclear_facility_factor = GER_wunderwaffen_production_speed_nuclear_facility_factor
+#	production_speed_nuclear_facility_factor = GER_wunderwaffen_production_speed_nuclear_facility_factor
 	sp_air_intercontinental_bomber_speed_factor = GER_wunderwaffen_sp_air_intercontinental_bomber_speed_factor
 	sp_air_mothership_aircraft_speed_factor = GER_wunderwaffen_sp_air_mothership_aircraft_speed_factor
 }
@@ -1149,9 +1149,9 @@ GER_proletariat_uprising_modifier = {
 
 	remove_trigger = {
 		OR = {
-			GER = {
-				has_government = communism
-			}
+#			GER = {
+#				has_government = communism
+#			}
 			ROOT = { 
 				NOT = {
 					controller = { original_tag = GER }
@@ -1433,7 +1433,7 @@ BEL_academies_of_belgium_dynamic_modifier = {
 	sp_tag_helicopter_speed_factor = BEL_academies_of_belgium_sp_tag_helicopter_speed_factor
 	special_project_speed_factor = BEL_academies_of_belgium_special_project_speed_factor
 	production_speed_facility_factor = BEL_academies_of_belgium_production_speed_facility_factor
-	production_speed_air_facility_factor = BEL_academies_of_belgium_production_speed_air_facility_factor
+#	production_speed_air_facility_factor = BEL_academies_of_belgium_production_speed_air_facility_factor
 }
 
 ### State Modifiers
@@ -1588,10 +1588,10 @@ COG_rwandan_separatism_modifier = {
 	remove_trigger = {
 		OR = {
 			ROOT = { is_owned_and_controlled_by = RWA } # ROOT refers to the state on which the modifier is added
-			COG = {
-				has_completed_focus = COG_the_pro_german_mwami_focus
-				has_completed_focus = COG_the_umwami_of_rwanda_focus
-			}
+#			COG = {
+#				has_completed_focus = COG_the_pro_german_mwami_focus
+#				has_completed_focus = COG_the_umwami_of_rwanda_focus
+#			}
 		}
 		
 	}
@@ -1610,9 +1610,9 @@ COG_burundian_separatism_modifier = {
 	remove_trigger = {
 		OR = {
 			ROOT = { is_owned_and_controlled_by = BRD } # ROOT refers to the state on which the modifier is added
-			COG = {
-				has_completed_focus = COG_the_mwami_of_burundi_focus
-			}
+#			COG = {
+#				has_completed_focus = COG_the_mwami_of_burundi_focus
+#			}
 		}
 	}
 
@@ -1700,7 +1700,7 @@ COG_state_loyal_to_free_congo_modifier = {
 
 idea_COG_river_navy = { #STATE MODIFIER
 	remove_trigger = { 
-		COG = { has_capitulated = yes } 
+#		COG = { has_capitulated = yes } 
 	}
 	icon = GFX_MODIFIER_NAVAL_INVASION_CAPACITY
 	army_core_defence_factor = 0.1

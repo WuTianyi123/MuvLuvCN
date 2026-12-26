@@ -301,7 +301,7 @@ sp_commercial_nuclear_reactor = {
 			hidden_effect = {
 				IF = {
 					limit = {
-						nuclear_reactor_heavy_water > 0
+#						nuclear_reactor_heavy_water > 0
 					}
 					remove_building = {
 						type = nuclear_reactor_heavy_water

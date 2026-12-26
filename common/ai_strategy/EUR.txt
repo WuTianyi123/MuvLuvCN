@@ -10,6 +10,7 @@
 # protect
 # influence
 EUR_area_priority = {
+	abort = { always = no }
 	enable = {
 		original_tag = EUR
 		date > 1998.12.31
@@ -57,6 +58,7 @@ EUR_area_priority = {
 }
 
 EUR_defend_doctrine = {
+	abort = { always = no }
 	enable = {
 		original_tag = EUR
 		date > 1998.12.31
@@ -114,6 +116,7 @@ EUR_defend_doctrine = {
 }
 
 EUR_all_tsf_plan = {
+	abort = { always = no }
 	enable = {
 		tag = EUR
 		date > 1998.12.31

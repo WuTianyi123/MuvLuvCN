@@ -35,7 +35,6 @@ technologies = {
 			level = 3
 		}
 	}
-}
 	MVLV_EnableBuilding_arms_factory = {
 		start_year = 1973
 		research_cost = 100

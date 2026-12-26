@@ -1,0 +1,145 @@
+# E9 muvluvCN 1.20 doctrine subdoctrines - special forces
+
+orbital_reentry_insertion = {
+    track = orbital_descent_track
+    name = E9_SUB_ORBITAL_REENTRY_INSERTION_NAME
+    description = E9_SUB_ORBITAL_REENTRY_INSERTION_DESC
+    icon = GFX_doctrine_milestone_special_forces
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    category_paratroopers = {
+        soft_attack = 0.05
+        defense = 0.05
+    }
+    planning_speed = 0.05
+    enable_tactic = tactic_orbit_diver
+    rewards = {
+        E9R_E9_SPECIAL_FORCES_SUBDOCTRINES_0_1 = {
+            category_paratroopers = {
+                breakthrough = 0.05
+            }
+        }
+        E9R_E9_SPECIAL_FORCES_SUBDOCTRINES_1_2 = {
+            category_paratroopers = {
+                max_organisation = 2
+            }
+        }
+        E9R_E9_SPECIAL_FORCES_SUBDOCTRINES_2_3 = {
+            category_paratroopers = {
+                soft_attack = 0.05
+            }
+        }
+    }
+}
+
+orbital_recon_designation = {
+    track = orbital_descent_track
+    name = E9_SUB_ORBITAL_RECON_DESIGNATION_NAME
+    description = E9_SUB_ORBITAL_RECON_DESIGNATION_DESC
+    icon = GFX_doctrine_milestone_special_forces
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    category_paratroopers = {
+        defense = 0.05
+    }
+    land_reinforce_rate = 0.03
+    planning_speed = 0.05
+    rewards = {
+        E9R_E9_SPECIAL_FORCES_SUBDOCTRINES_3_1 = {
+            category_paratroopers = {
+                defense = 0.05
+            }
+        }
+        E9R_E9_SPECIAL_FORCES_SUBDOCTRINES_4_2 = {
+            category_paratroopers = {
+                max_organisation = 2
+            }
+        }
+        E9R_E9_SPECIAL_FORCES_SUBDOCTRINES_5_3 = {
+            planning_speed = 0.05
+        }
+    }
+}
+
+marine_landing = {
+    track = amphibious_ops_track
+    name = E9_SUB_MARINE_LANDING_NAME
+    description = E9_SUB_MARINE_LANDING_DESC
+    icon = GFX_doctrine_milestone_special_forces
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    MVLV_asa_battalion = {
+        amphibious = {
+            attack = 0.05
+            defence = 0.05
+        }
+    }
+    marine = {
+        amphibious = {
+            attack = 0.05
+            defence = 0.05
+        }
+    }
+    rewards = {
+        E9R_E9_SPECIAL_FORCES_SUBDOCTRINES_6_1 = {
+            MVLV_asa_battalion = {
+                soft_attack = 0.05
+            }
+        }
+        E9R_E9_SPECIAL_FORCES_SUBDOCTRINES_7_2 = {
+            marine = {
+                amphibious = {
+                    attack = 0.05
+                }
+            }
+        }
+        E9R_E9_SPECIAL_FORCES_SUBDOCTRINES_8_3 = {
+            MVLV_asa_battalion = {
+                defense = 0.05
+            }
+        }
+    }
+}
+
+tsf_marine_assault = {
+    track = amphibious_ops_track
+    name = E9_SUB_TSF_MARINE_ASSAULT_NAME
+    description = E9_SUB_TSF_MARINE_ASSAULT_DESC
+    icon = GFX_doctrine_milestone_special_forces
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    category_MVLV_asa = {
+        breakthrough = 0.05
+        soft_attack = 0.05
+    }
+    rewards = {
+        E9R_E9_SPECIAL_FORCES_SUBDOCTRINES_9_1 = {
+            category_MVLV_asa = {
+                breakthrough = 0.05
+            }
+        }
+        E9R_E9_SPECIAL_FORCES_SUBDOCTRINES_10_2 = {
+            category_MVLV_asa = {
+                soft_attack = 0.05
+            }
+        }
+        E9R_E9_SPECIAL_FORCES_SUBDOCTRINES_11_3 = {
+            category_MVLV_asa = {
+                max_organisation = 2
+            }
+        }
+    }
+}
+

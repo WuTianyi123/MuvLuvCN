@@ -1,0 +1,126 @@
+air_fire_support = {
+    folder = air
+    name = E9_GRAND_AIR_FIRE_SUPPORT
+    description = E9_GRAND_AIR_FIRE_SUPPORT_DESC
+    icon = GFX_doctrine_direct_ground_support_medium
+    available = {
+        NOT = { is_in_faction_with = BET }
+    }
+    visible = { always = yes }
+    xp_cost = 100
+    xp_type = air
+    ai_will_do = { base = 1 }
+    tracks = {
+        al_shell_suppression
+        close_air_support
+        strategic_bombardment
+        air_command
+    }
+    air_cas_efficiency = 0.1
+    air_cas_present_factor = 0.05
+    air_mission_efficiency = 0.05
+    enable_tactic = tactic_barrage
+    enable_tactic = tactic_planned_attack
+        milestones = {
+        {
+            air_superiority_efficiency = 0.05
+            air_mission_efficiency = 0.05
+        }
+        {
+            air_cas_efficiency = 0.1
+            category_cas = { air_ground_attack = 0.05 }
+            army_bonus_air_superiority_factor = 0.05
+        }
+        {
+            air_strategic_bomber_bombing_factor = 0.1
+            air_range_factor = 0.05
+        }
+        {
+            air_mission_efficiency = 0.05
+            air_superiority_detect_factor = 0.05
+        }
+    }
+}
+
+strategic_strike = {
+    folder = air
+    name = E9_GRAND_STRATEGIC_STRIKE
+    description = E9_GRAND_STRATEGIC_STRIKE_DESC
+    icon = GFX_doctrine_strategic_destruction_medium
+    available = {
+        NOT = { is_in_faction_with = BET }
+    }
+    visible = { always = yes }
+    xp_cost = 100
+    xp_type = air
+    ai_will_do = { base = 1 }
+    tracks = {
+        al_shell_suppression
+        close_air_support
+        strategic_bombardment
+        air_command
+    }
+    air_strategic_bomber_bombing_factor = 0.1
+    air_strategic_bomber_defence_factor = 0.05
+    air_range_factor = 0.05
+        milestones = {
+        {
+            air_superiority_efficiency = 0.05
+            air_mission_efficiency = 0.05
+        }
+        {
+            air_cas_efficiency = 0.1
+            category_cas = { air_ground_attack = 0.05 }
+            army_bonus_air_superiority_factor = 0.05
+        }
+        {
+            air_strategic_bomber_bombing_factor = 0.1
+            air_range_factor = 0.05
+        }
+        {
+            air_mission_efficiency = 0.05
+            air_superiority_detect_factor = 0.05
+        }
+    }
+}
+
+beta_doctrine = {
+    folder = air
+    name = E9_GRAND_BETA_DOCTRINE
+    description = E9_GRAND_BETA_DOCTRINE_DESC
+    icon = GFX_doctrine_operational_destruction_medium
+    available = { is_in_faction_with = BET }
+    visible = { is_in_faction_with = BET }
+    xp_cost = 100
+    xp_type = air
+    ai_will_do = { base = 1 }
+    tracks = {
+        al_shell_suppression
+        close_air_support
+        strategic_bombardment
+        air_command
+    }
+    enable_tactic = tactic_beta_underground_assault
+    enable_tactic = tactic_beta_hive_inner_combat
+    army_attack_factor = 0.05
+    army_defence_factor = 0.05
+        milestones = {
+        {
+            air_superiority_efficiency = 0.05
+            air_mission_efficiency = 0.05
+        }
+        {
+            air_cas_efficiency = 0.1
+            category_cas = { air_ground_attack = 0.05 }
+            army_bonus_air_superiority_factor = 0.05
+        }
+        {
+            air_strategic_bomber_bombing_factor = 0.1
+            air_range_factor = 0.05
+        }
+        {
+            air_mission_efficiency = 0.05
+            air_superiority_detect_factor = 0.05
+        }
+    }
+}

@@ -366,7 +366,7 @@ ideas = {
 			}
 			modifier = {
 				army_org_regain = 0.05
-				army_org_regain = -0.05
+#				army_org_regain = -0.05
 			}
 		}
 		#樱花作战的经验 

@@ -236,6 +236,7 @@ BETA_strategic_plan = {
 #}
 ###BETAの遠征军を制限します。###
 send_volunteers_limiter_BETA = {
+	abort = { always = no }
 	enable = {
 		is_ai = yes
 		has_war = yes

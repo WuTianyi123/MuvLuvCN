@@ -26,4 +26,9 @@ categories = {
 	    }
 	}
 
+	e9_strategic_raids = {
+	    intel_source = air
+	    free_targeting = yes
+	    available = { always = yes }
+	}
 }

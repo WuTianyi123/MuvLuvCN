@@ -2909,7 +2909,7 @@ sp_naval_ice_carrier = {
 					cost_factor = 0.5
 					equipment = ship_hull_mega_carrier
 				}
-				SP_create_variant_of_habakkuk_for_production_line = yes
+#				SP_create_variant_of_habakkuk_for_production_line = yes
 				custom_effect_tooltip = {
 					localization_key = SP_UNLOCK_TECH
 					TECH = sp_refined_pykrete
@@ -3078,7 +3078,7 @@ sp_naval_underway_replenishment = {
 		FROM = {
 			OR = {
 				has_tech = base_strike
-				has_tech = fleet_in_being
+#				has_tech = fleet_in_being
 			}
 		}
  

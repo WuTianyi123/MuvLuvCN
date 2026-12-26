@@ -10,6 +10,7 @@
 # protect
 # influence
 JAP_area_priority = {
+	abort = { always = no }
 	enable = {
 		original_tag = JAP
 		date > 1998.12.31
@@ -72,6 +73,7 @@ JAP_area_priority = {
 }
 
 JAP_defend_doctrine = {
+	abort = { always = no }
 	enable = {
 		original_tag = JAP
 		date > 1998.12.31
@@ -134,6 +136,7 @@ JAP_defend_doctrine = {
 }
 
 JAP_strategic_plan = {
+	abort = { always = no }
 	enable = {
 		tag = JAP
 		date > 1998.12.31

@@ -1,0 +1,22 @@
+orbital_descent_track = {
+    name = E9_TRACK_ORBITAL_DESCENT
+    background = "GFX_paratroopers_bg"
+    icon = "GFX_doctrine_milestone_special_forces"
+    icon_frame = "GFX_doctrine_decor_special_forces"
+    mastery = {
+        multiplier = 6.0
+        categories = { category_paratroopers category_special_forces }
+        sub_units = { paratrooper }
+    }
+}
+
+amphibious_ops_track = {
+    name = E9_TRACK_AMPHIBIOUS_OPS
+    background = "GFX_marine_bg"
+    icon = "GFX_doctrine_milestone_special_forces"
+    icon_frame = "GFX_doctrine_decor_special_forces"
+    mastery = {
+        multiplier = 4.0
+        sub_units = { marine MVLV_asa_battalion }
+    }
+}

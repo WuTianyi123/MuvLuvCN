@@ -1,4 +1,5 @@
 H26_defend_doctrine = {
+	abort = { always = no }
 	enable = {
 		original_tag = H26
 		date > 1998.12.31

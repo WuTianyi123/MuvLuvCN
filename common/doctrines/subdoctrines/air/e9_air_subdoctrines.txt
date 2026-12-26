@@ -1,0 +1,214 @@
+# E9 muvluvCN 1.20 doctrine subdoctrines - air
+
+al_shell_saturation = {
+    track = al_shell_suppression
+    name = E9_SUB_AL_SHELL_SATURATION_NAME
+    description = E9_SUB_AL_SHELL_SATURATION_DESC
+    icon = GFX_doctrine_milestone_fighter_air
+    xp_cost = 100
+    xp_type = air
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    category_fighter = {
+        air_attack = 0.05
+        air_agility = 0.05
+    }
+    air_mission_efficiency = 0.05
+    rewards = {
+        E9R_E9_AIR_SUBDOCTRINES_0_1 = {
+            air_superiority_efficiency = 0.05
+        }
+        E9R_E9_AIR_SUBDOCTRINES_1_2 = {
+            category_fighter = {
+                air_defence = 0.05
+            }
+        }
+        E9R_E9_AIR_SUBDOCTRINES_2_3 = {
+            air_superiority_detect_factor = 0.05
+        }
+    }
+}
+
+heavy_metal_cloud = {
+    track = al_shell_suppression
+    name = E9_SUB_HEAVY_METAL_CLOUD_NAME
+    description = E9_SUB_HEAVY_METAL_CLOUD_DESC
+    icon = GFX_doctrine_milestone_fighter_air
+    xp_cost = 100
+    xp_type = air
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    air_superiority_efficiency = 0.05
+    air_mission_efficiency = 0.05
+    rewards = {
+        E9R_E9_AIR_SUBDOCTRINES_3_1 = {
+            air_superiority_detect_factor = 0.05
+        }
+        E9R_E9_AIR_SUBDOCTRINES_4_2 = {
+            air_interception_detect_factor = 0.05
+        }
+        E9R_E9_AIR_SUBDOCTRINES_5_3 = {
+            air_superiority_efficiency = 0.05
+        }
+    }
+}
+
+ground_attack_wing = {
+    track = close_air_support
+    name = E9_SUB_GROUND_ATTACK_WING_NAME
+    description = E9_SUB_GROUND_ATTACK_WING_DESC
+    icon = GFX_doctrine_milestone_striker_air
+    xp_cost = 100
+    xp_type = air
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    air_cas_efficiency = 0.1
+    category_cas = {
+        air_ground_attack = 0.05
+    }
+    air_cas_present_factor = 0.05
+    rewards = {
+        E9R_E9_AIR_SUBDOCTRINES_6_1 = {
+            air_cas_efficiency = 0.05
+        }
+        E9R_E9_AIR_SUBDOCTRINES_7_2 = {
+            army_bonus_air_superiority_factor = 0.05
+        }
+        E9R_E9_AIR_SUBDOCTRINES_8_3 = {
+            air_mission_efficiency = 0.05
+        }
+    }
+}
+
+heavy_bomber_wing = {
+    track = close_air_support
+    name = E9_SUB_HEAVY_BOMBER_WING_NAME
+    description = E9_SUB_HEAVY_BOMBER_WING_DESC
+    icon = GFX_doctrine_milestone_striker_air
+    xp_cost = 100
+    xp_type = air
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    category_cas = {
+        air_ground_attack = 0.05
+    }
+    air_range_factor = 0.05
+    rewards = {
+        E9R_E9_AIR_SUBDOCTRINES_9_1 = {
+            category_cas = {
+                air_ground_attack = 0.05
+            }
+        }
+        E9R_E9_AIR_SUBDOCTRINES_10_2 = {
+            air_mission_efficiency = 0.05
+        }
+        E9R_E9_AIR_SUBDOCTRINES_11_3 = {
+            air_cas_efficiency = 0.05
+        }
+    }
+}
+
+g_bomb_projection = {
+    track = strategic_bombardment
+    name = E9_SUB_G_BOMB_PROJECTION_NAME
+    description = E9_SUB_G_BOMB_PROJECTION_DESC
+    icon = GFX_doctrine_milestone_heavy_air
+    xp_cost = 100
+    xp_type = air
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    air_strategic_bomber_bombing_factor = 0.1
+    air_range_factor = 0.05
+    rewards = {
+        E9R_E9_AIR_SUBDOCTRINES_12_1 = {
+            air_strategic_bomber_bombing_factor = 0.05
+        }
+        E9R_E9_AIR_SUBDOCTRINES_13_2 = {
+            air_range_factor = 0.05
+        }
+        E9R_E9_AIR_SUBDOCTRINES_14_3 = {
+            air_mission_efficiency = 0.05
+        }
+    }
+}
+
+hive_strategic_bombing = {
+    track = strategic_bombardment
+    name = E9_SUB_HIVE_STRATEGIC_BOMBING_NAME
+    description = E9_SUB_HIVE_STRATEGIC_BOMBING_DESC
+    icon = GFX_doctrine_milestone_heavy_air
+    xp_cost = 100
+    xp_type = air
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    air_strategic_bomber_defence_factor = 0.1
+    air_strategic_bomber_bombing_factor = 0.05
+    rewards = {
+        E9R_E9_AIR_SUBDOCTRINES_15_1 = {
+            air_strategic_bomber_bombing_factor = 0.05
+        }
+        E9R_E9_AIR_SUBDOCTRINES_16_2 = {
+            air_strategic_bomber_defence_factor = 0.05
+        }
+        E9R_E9_AIR_SUBDOCTRINES_17_3 = {
+            air_range_factor = 0.05
+        }
+    }
+}
+
+air_operation_control = {
+    track = air_command
+    name = E9_SUB_AIR_OPERATION_CONTROL_NAME
+    description = E9_SUB_AIR_OPERATION_CONTROL_DESC
+    icon = GFX_doctrine_milestone_fighter_air
+    xp_cost = 100
+    xp_type = air
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    air_mission_efficiency = 0.05
+    air_superiority_detect_factor = 0.05
+    rewards = {
+        E9R_E9_AIR_SUBDOCTRINES_air_operation_control_1 = {
+            air_superiority_efficiency = 0.05
+        }
+        E9R_E9_AIR_SUBDOCTRINES_air_operation_control_2 = {
+            air_interception_detect_factor = 0.05
+        }
+        E9R_E9_AIR_SUBDOCTRINES_air_operation_control_3 = {
+            air_mission_efficiency = 0.05
+        }
+    }
+}
+
+air_search_network = {
+    track = air_command
+    name = E9_SUB_AIR_SEARCH_NETWORK_NAME
+    description = E9_SUB_AIR_SEARCH_NETWORK_DESC
+    icon = GFX_doctrine_milestone_fighter_air
+    xp_cost = 100
+    xp_type = air
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = { base = 1 }
+    air_superiority_detect_factor = 0.05
+    air_interception_detect_factor = 0.05
+    rewards = {
+        E9R_E9_AIR_SUBDOCTRINES_air_search_network_1 = {
+            air_superiority_efficiency = 0.05
+        }
+        E9R_E9_AIR_SUBDOCTRINES_air_search_network_2 = {
+            air_mission_efficiency = 0.05
+        }
+        E9R_E9_AIR_SUBDOCTRINES_air_search_network_3 = {
+            air_range_factor = 0.05
+        }
+    }
+}
+

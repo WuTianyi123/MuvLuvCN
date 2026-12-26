@@ -1,0 +1,6 @@
+E9_hive_bombed = {
+    enable = { always = yes }
+    icon = GFX_modifiers_demilitarize_zone
+    army_attack_factor = -0.03
+    army_defence_factor = -0.03
+}

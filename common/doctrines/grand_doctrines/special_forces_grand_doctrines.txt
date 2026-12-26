@@ -1,0 +1,67 @@
+orbital_descent = {
+    folder = special_forces
+    name = E9_GRAND_ORBITAL_DESCENT
+    description = E9_GRAND_ORBITAL_DESCENT_DESC
+    icon = GFX_doctrine_special_forces_1_medium
+    available = {
+        NOT = { is_in_faction_with = BET }
+    }
+    visible = { always = yes }
+    xp_cost = 100
+    xp_type = army
+    ai_will_do = { base = 1 }
+    max_track_columns = 2
+    tracks = {
+        orbital_descent_track
+        amphibious_ops_track
+    }
+    category_paratroopers = {
+        soft_attack = 0.05
+        defense = 0.05
+        max_organisation = 2
+    }
+    planning_speed = 0.05
+    enable_tactic = tactic_orbit_diver
+    enable_tactic = tactic_human_hive_inner_combat
+    milestones = {
+        { category_paratroopers = { breakthrough = 0.05 max_organisation = 2 } }
+        { MVLV_asa_battalion = { soft_attack = 0.05 } marine = { defense = 0.05 } }
+    }
+}
+
+amphibious_operations = {
+    folder = special_forces
+    name = E9_GRAND_AMPHIBIOUS_OPERATIONS
+    description = E9_GRAND_AMPHIBIOUS_OPERATIONS_DESC
+    icon = GFX_doctrine_special_forces_2_medium
+    available = {
+        NOT = { is_in_faction_with = BET }
+    }
+    visible = { always = yes }
+    xp_cost = 100
+    xp_type = army
+    ai_will_do = { base = 1 }
+    max_track_columns = 2
+    tracks = {
+        orbital_descent_track
+        amphibious_ops_track
+    }
+    MVLV_asa_battalion = {
+        amphibious = {
+            attack = 0.05
+            defence = 0.05
+        }
+    }
+    marine = {
+        amphibious = {
+            attack = 0.05
+            defence = 0.05
+        }
+    }
+    enable_tactic = tactic_seize_bridge
+    milestones = {
+        { category_paratroopers = { defense = 0.05 max_organisation = 2 } }
+        { MVLV_asa_battalion = { amphibious = { attack = 0.05 defence = 0.05 } } category_MVLV_asa = { soft_attack = 0.05 } }
+    }
+}
+

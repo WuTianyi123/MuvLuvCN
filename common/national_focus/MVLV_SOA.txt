@@ -52,7 +52,7 @@ focus_tree = {
 		}
 		cost = 4
 		completion_reward = {
-			replace_civ_with_arms_factories = yes
+#			replace_civ_with_arms_factories = yes
 			add_war_support = 0.05
 		}
 		ai_will_do = {
@@ -71,7 +71,7 @@ focus_tree = {
 		cost = 8
 		completion_reward = {
 			remove_ideas = SOA_happy
-			replace_civ_with_arms_factories = yes
+#			replace_civ_with_arms_factories = yes
 			if = {
 				limit = {
 					has_dlc = "No Step Back"

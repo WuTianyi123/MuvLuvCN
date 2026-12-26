@@ -1,0 +1,918 @@
+# E10 muvluvCN 1.20 land subdoctrines - v4 (11 subdocs, 4 tracks)
+
+
+armored_defense_line = {
+    track = armor
+    name = E9_SUB_ARMORED_DEFENSE_LINE_NAME
+    description = E9_SUB_ARMORED_DEFENSE_LINE_DESC
+    icon = GFX_doctrine_milestone_armored_land
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = {
+        base = 1
+        modifier = {
+            factor = 2.2
+            original_tag = CHI
+        }
+        modifier = {
+            factor = 2
+            original_tag = AFR
+        }
+        modifier = {
+            factor = 2
+            original_tag = GEU
+        }
+        modifier = {
+            factor = 1.8
+            original_tag = JAP
+        }
+    }
+    medium_armor = {
+        defense = 0.05
+    }
+    MVLV_combined_arms_battalion = {
+        defense = 0.05
+    }
+    dig_in_speed_factor = 0.1
+    rewards = {
+        tier1 = {
+            medium_armor = {
+                defense = 0.05
+            }
+            MVLV_combined_arms_battalion = {
+                defense = 0.05
+            }
+        }
+        tier2 = {
+            max_dig_in_factor = 0.05
+            land_reinforce_rate = 0.03
+        }
+        tier3 = {
+            medium_armor = {
+                hard_attack = 0.05
+            }
+        }
+        tier4 = {
+            medium_armor = {
+                soft_attack = 0.05
+            }
+            MVLV_combined_arms_battalion = {
+                soft_attack = 0.05
+            }
+        }
+        tier5 = {
+            dig_in_speed_factor = 0.1
+            max_dig_in_factor = 0.05
+        }
+    }
+}
+
+armored_mobile_defense = {
+    track = armor
+    name = E9_SUB_ARMORED_MOBILE_DEFENSE_NAME
+    description = E9_SUB_ARMORED_MOBILE_DEFENSE_DESC
+    icon = GFX_doctrine_milestone_armored_land
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = {
+        base = 1
+        modifier = {
+            factor = 2.4
+            original_tag = SOV
+        }
+        modifier = {
+            factor = 1.8
+            original_tag = EEA
+        }
+    }
+    medium_armor = {
+        breakthrough = 0.05
+    }
+    army_speed_factor = 0.05
+    land_reinforce_rate = 0.02
+    rewards = {
+        tier1 = {
+            medium_armor = {
+                max_organisation = 1
+            }
+        }
+        tier2 = {
+            medium_armor = {
+                breakthrough = 0.05
+            }
+            MVLV_combined_arms_battalion = {
+                breakthrough = 0.05
+            }
+        }
+        tier3 = {
+            MVLV_combined_arms_battalion = {
+                soft_attack = 0.05
+            }
+        }
+        tier4 = {
+            planning_speed = 0.05
+            coordination_bonus = 0.05
+        }
+        tier5 = {
+            org_loss_when_moving = -0.05
+            army_speed_factor = 0.05
+        }
+    }
+}
+
+armored_escort = {
+    track = armor
+    name = E9_SUB_ARMORED_ESCORT_NAME
+    description = E9_SUB_ARMORED_ESCORT_DESC
+    icon = GFX_doctrine_milestone_armored_land
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = {
+        base = 1
+        modifier = {
+            factor = 2
+            original_tag = USA
+        }
+        modifier = {
+            factor = 2
+            original_tag = EUR
+        }
+        modifier = {
+            factor = 1.8
+            original_tag = UNI
+        }
+    }
+    medium_armor = {
+        soft_attack = 0.05
+    }
+    MVLV_combined_arms_battalion = {
+        soft_attack = 0.05
+    }
+    infantry = {
+        defense = 0.05
+    }
+    coordination_bonus = 0.05
+    rewards = {
+        tier1 = {
+            medium_armor = {
+                soft_attack = 0.05
+            }
+            infantry = {
+                soft_attack = 0.05
+            }
+        }
+        tier2 = {
+            infantry = {
+                defense = 0.05
+            }
+            MVLV_combined_arms_battalion = {
+                defense = 0.05
+            }
+        }
+        tier3 = {
+            medium_armor = {
+                defense = 0.05
+            }
+            MVLV_combined_arms_battalion = {
+                hard_attack = 0.05
+            }
+        }
+        tier4 = {
+            coordination_bonus = 0.05
+            planning_speed = 0.05
+        }
+        tier5 = {
+            category_MVLV_tsf = {
+                defense = 0.05
+            }
+        }
+    }
+}
+
+armored_hunter = {
+    track = armor
+    name = E9_SUB_ARMORED_HUNTER_NAME
+    description = E9_SUB_ARMORED_HUNTER_DESC
+    icon = GFX_doctrine_milestone_armored_land
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = {
+        base = 1
+        modifier = {
+            factor = 1.5
+            original_tag = SOV
+        }
+        modifier = {
+            factor = 1.5
+            original_tag = EEA
+        }
+        modifier = {
+            factor = 1.5
+            original_tag = AFR
+        }
+    }
+    medium_armor = {
+        hard_attack = 0.05
+        defense = 0.05
+    }
+    MVLV_combined_arms_battalion = {
+        hard_attack = 0.05
+    }
+    rewards = {
+        tier1 = {
+            medium_armor = {
+                defense = 0.05
+            }
+            max_dig_in_factor = 0.05
+        }
+        tier2 = {
+            medium_armor = {
+                hard_attack = 0.05
+            }
+            anti_tank = {
+                hard_attack = 0.05
+            }
+        }
+        tier3 = {
+            planning_speed = 0.05
+        }
+        tier4 = {
+            medium_armor = {
+                breakthrough = 0.05
+            }
+        }
+        tier5 = {
+            medium_armor = {
+                defense = 0.05
+                hard_attack = 0.05
+            }
+        }
+    }
+}
+
+concentrated_fire = {
+    track = fire_support
+    name = E9_SUB_CONCENTRATED_FIRE_NAME
+    description = E9_SUB_CONCENTRATED_FIRE_DESC
+    icon = GFX_doctrine_milestone_artillery_land
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = {
+        base = 1
+        modifier = {
+            factor = 2.5
+            original_tag = USA
+        }
+        modifier = {
+            factor = 1.8
+            original_tag = CHI
+        }
+        modifier = {
+            factor = 1.5
+            original_tag = JAP
+        }
+        modifier = {
+            factor = 1.5
+            original_tag = EEA
+        }
+        modifier = {
+            factor = 1.7
+            original_tag = GEU
+        }
+        modifier = {
+            factor = 1.5
+            original_tag = AFR
+        }
+    }
+    artillery = {
+        soft_attack = 0.05
+    }
+    artillery_brigade = {
+        soft_attack = 0.05
+    }
+    rocket_artillery = {
+        soft_attack = 0.05
+    }
+    rocket_artillery_brigade = {
+        soft_attack = 0.05
+    }
+    light_armor = {
+        soft_attack = 0.05
+    }
+    light_tank_recon = {
+        defense = 0.05
+    }
+    modern_sp_anti_air_brigade = {
+        soft_attack = 0.05
+    }
+    railway_gun = {
+        soft_attack = 0.05
+    }
+    anti_tank = {
+        hard_attack = 0.05
+    }
+    planning_speed = 0.05
+    rewards = {
+        tier1 = {
+            artillery = {
+                soft_attack = 0.05
+            }
+            artillery_brigade = {
+                soft_attack = 0.05
+            }
+        }
+        tier2 = {
+            planning_speed = 0.05
+            max_planning = 0.05
+        }
+        tier3 = {
+            rocket_artillery = {
+                soft_attack = 0.05
+            }
+            rocket_artillery_brigade = {
+                soft_attack = 0.05
+            }
+        }
+        tier4 = {
+            light_armor = {
+                soft_attack = 0.05
+            }
+            modern_sp_anti_air_brigade = {
+                air_attack = 0.05
+            }
+        }
+        tier5 = {
+            artillery = {
+                soft_attack = 0.05
+            }
+            anti_tank = {
+                hard_attack = 0.05
+            }
+            railway_gun = {
+                soft_attack = 0.05
+            }
+        }
+    }
+}
+
+accompanying_fire = {
+    track = fire_support
+    name = E9_SUB_ACCOMPANYING_FIRE_NAME
+    description = E9_SUB_ACCOMPANYING_FIRE_DESC
+    icon = GFX_doctrine_milestone_artillery_land
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = {
+        base = 1
+        modifier = {
+            factor = 1.8
+            original_tag = SOV
+        }
+        modifier = {
+            factor = 1.8
+            original_tag = EUR
+        }
+        modifier = {
+            factor = 1.8
+            original_tag = UNI
+        }
+    }
+    artillery = {
+        defense = 0.05
+    }
+    artillery_brigade = {
+        defense = 0.05
+    }
+    rocket_artillery = {
+        defense = 0.05
+    }
+    rocket_artillery_brigade = {
+        defense = 0.05
+    }
+    light_armor = {
+        soft_attack = 0.05
+    }
+    light_tank_recon = {
+        defense = 0.05
+    }
+    modern_sp_anti_air_brigade = {
+        defense = 0.05
+    }
+    anti_tank = {
+        defense = 0.05
+    }
+    org_loss_when_moving = -0.05
+    army_speed_factor = 0.05
+    rewards = {
+        tier1 = {
+            artillery = {
+                defense = 0.05
+            }
+            light_armor = {
+                soft_attack = 0.05
+            }
+        }
+        tier2 = {
+            artillery = {
+                soft_attack = 0.05
+            }
+            artillery_brigade = {
+                soft_attack = 0.05
+            }
+        }
+        tier3 = {
+            light_armor = {
+                soft_attack = 0.05
+            }
+            light_tank_recon = {
+                defense = 0.05
+            }
+        }
+        tier4 = {
+            org_loss_when_moving = -0.05
+            army_speed_factor = 0.05
+        }
+        tier5 = {
+            anti_tank = {
+                hard_attack = 0.05
+            }
+            modern_sp_anti_air_brigade = {
+                soft_attack = 0.05
+            }
+            artillery = {
+                defense = 0.05
+            }
+        }
+    }
+}
+
+tsf_close_combat = {
+    track = tsf
+    name = E9_SUB_TSF_CLOSE_COMBAT_NAME
+    description = E9_SUB_TSF_CLOSE_COMBAT_DESC
+    icon = GFX_E9_doctrine_tsf_priority
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = {
+        base = 1
+        modifier = {
+            factor = 2.4
+            original_tag = SOV
+        }
+        modifier = {
+            factor = 2.4
+            original_tag = JAP
+        }
+        modifier = {
+            factor = 1.8
+            original_tag = EEA
+        }
+        modifier = {
+            factor = 1.5
+            original_tag = CHI
+        }
+        modifier = {
+            factor = 1.4
+            original_tag = GEU
+        }
+        modifier = {
+            factor = 1.4
+            original_tag = AFR
+        }
+    }
+    category_MVLV_tsf = {
+        soft_attack = 0.05
+        hard_attack = 0.05
+        breakthrough = 0.05
+    }
+    category_MVLV_tsa = {
+        soft_attack = 0.05
+        hard_attack = 0.05
+        breakthrough = 0.05
+    }
+    category_MVLV_asa = {
+        soft_attack = 0.05
+        hard_attack = 0.05
+        breakthrough = 0.05
+    }
+    category_MVLV_xg = {
+        soft_attack = 0.05
+        hard_attack = 0.05
+        breakthrough = 0.05
+    }
+    rewards = {
+        tier1 = {
+            category_MVLV_tsf = {
+                soft_attack = 0.05
+            }
+            category_MVLV_tsa = {
+                soft_attack = 0.05
+            }
+            category_MVLV_asa = {
+                soft_attack = 0.05
+            }
+            category_MVLV_xg = {
+                soft_attack = 0.05
+            }
+        }
+        tier2 = {
+            category_MVLV_tsf = {
+                hard_attack = 0.05
+            }
+            category_MVLV_tsa = {
+                hard_attack = 0.05
+            }
+            category_MVLV_asa = {
+                hard_attack = 0.05
+            }
+            category_MVLV_xg = {
+                hard_attack = 0.05
+            }
+        }
+        tier3 = {
+            category_MVLV_tsf = {
+                breakthrough = 0.05
+            }
+            category_MVLV_tsa = {
+                breakthrough = 0.05
+            }
+            category_MVLV_asa = {
+                breakthrough = 0.05
+            }
+            category_MVLV_xg = {
+                breakthrough = 0.05
+            }
+        }
+        tier4 = {
+            category_MVLV_tsf = {
+                max_organisation = 2
+            }
+            category_MVLV_tsa = {
+                max_organisation = 2
+            }
+            category_MVLV_asa = {
+                max_organisation = 2
+            }
+            category_MVLV_xg = {
+                max_organisation = 2
+            }
+        }
+        tier5 = {
+            category_MVLV_tsf = {
+                defense = 0.05
+            }
+            category_MVLV_tsa = {
+                defense = 0.05
+            }
+            category_MVLV_asa = {
+                defense = 0.05
+            }
+            category_MVLV_xg = {
+                defense = 0.05
+            }
+        }
+    }
+}
+
+tsf_long_range_fire = {
+    track = tsf
+    name = E9_SUB_TSF_LONG_RANGE_FIRE_NAME
+    description = E9_SUB_TSF_LONG_RANGE_FIRE_DESC
+    icon = GFX_E9_doctrine_tsf_priority
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = {
+        base = 1
+        modifier = {
+            factor = 2.8
+            original_tag = USA
+        }
+        modifier = {
+            factor = 1.2
+            original_tag = EUR
+        }
+    }
+    category_MVLV_tsf = {
+        soft_attack = 0.05
+        hard_attack = 0.05
+        defense = 0.05
+    }
+    category_MVLV_tsa = {
+        soft_attack = 0.05
+        hard_attack = 0.05
+        defense = 0.05
+    }
+    category_MVLV_asa = {
+        soft_attack = 0.05
+        hard_attack = 0.05
+        defense = 0.05
+    }
+    category_MVLV_xg = {
+        soft_attack = 0.05
+        hard_attack = 0.05
+        defense = 0.05
+    }
+    planning_speed = 0.05
+    rewards = {
+        tier1 = {
+            planning_speed = 0.05
+            coordination_bonus = 0.05
+        }
+        tier2 = {
+            category_MVLV_tsf = {
+                soft_attack = 0.05
+            }
+            category_MVLV_tsa = {
+                soft_attack = 0.05
+            }
+            category_MVLV_asa = {
+                soft_attack = 0.05
+            }
+            category_MVLV_xg = {
+                soft_attack = 0.05
+            }
+        }
+        tier3 = {
+            category_MVLV_tsf = {
+                hard_attack = 0.05
+            }
+            category_MVLV_tsa = {
+                hard_attack = 0.05
+            }
+            category_MVLV_asa = {
+                hard_attack = 0.05
+            }
+            category_MVLV_xg = {
+                hard_attack = 0.05
+            }
+        }
+        tier4 = {
+            category_MVLV_tsf = {
+                max_organisation = 2
+            }
+            category_MVLV_tsa = {
+                max_organisation = 2
+            }
+            category_MVLV_asa = {
+                max_organisation = 2
+            }
+            category_MVLV_xg = {
+                max_organisation = 2
+            }
+        }
+        tier5 = {
+            category_MVLV_tsf = {
+                soft_attack = 0.05
+                defense = 0.05
+            }
+            category_MVLV_tsa = {
+                soft_attack = 0.05
+                defense = 0.05
+            }
+            category_MVLV_asa = {
+                soft_attack = 0.05
+                defense = 0.05
+            }
+            category_MVLV_xg = {
+                soft_attack = 0.05
+                defense = 0.05
+            }
+        }
+    }
+}
+
+tsf_mobile_assault = {
+    track = tsf
+    name = E9_SUB_TSF_MOBILE_ASSAULT_NAME
+    description = E9_SUB_TSF_MOBILE_ASSAULT_DESC
+    icon = GFX_E9_doctrine_tsf_priority
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = {
+        base = 1
+        modifier = {
+            factor = 1.8
+            original_tag = SOV
+        }
+        modifier = {
+            factor = 1.8
+            original_tag = EUR
+        }
+        modifier = {
+            factor = 1.8
+            original_tag = EEA
+        }
+        modifier = {
+            factor = 1.4
+            original_tag = UNI
+        }
+    }
+    category_MVLV_tsf = {
+        breakthrough = 0.05
+        soft_attack = 0.03
+    }
+    category_MVLV_tsa = {
+        breakthrough = 0.05
+        soft_attack = 0.03
+    }
+    category_MVLV_asa = {
+        breakthrough = 0.05
+        soft_attack = 0.03
+    }
+    category_MVLV_xg = {
+        breakthrough = 0.05
+        soft_attack = 0.03
+    }
+    army_speed_factor = 0.05
+    rewards = {
+        tier1 = {
+            army_speed_factor = 0.05
+        }
+        tier2 = {
+            category_MVLV_tsf = {
+                breakthrough = 0.05
+            }
+            category_MVLV_tsa = {
+                breakthrough = 0.05
+            }
+            category_MVLV_asa = {
+                breakthrough = 0.05
+            }
+            category_MVLV_xg = {
+                breakthrough = 0.05
+            }
+        }
+        tier3 = {
+            category_MVLV_tsf = {
+                soft_attack = 0.05
+            }
+            category_MVLV_tsa = {
+                soft_attack = 0.05
+            }
+            category_MVLV_asa = {
+                soft_attack = 0.05
+            }
+            category_MVLV_xg = {
+                soft_attack = 0.05
+            }
+        }
+        tier4 = {
+            org_loss_when_moving = -0.05
+            category_MVLV_tsf = {
+                initiative = 0.01
+            }
+            category_MVLV_tsa = {
+                initiative = 0.01
+            }
+            category_MVLV_asa = {
+                initiative = 0.01
+            }
+            category_MVLV_xg = {
+                initiative = 0.01
+            }
+        }
+        tier5 = {
+            category_MVLV_tsf = {
+                max_organisation = 2
+            }
+            category_MVLV_tsa = {
+                max_organisation = 2
+            }
+            category_MVLV_asa = {
+                max_organisation = 2
+            }
+            category_MVLV_xg = {
+                max_organisation = 2
+            }
+        }
+    }
+}
+
+mission_command = {
+    track = operations
+    name = E9_SUB_MISSION_COMMAND_NAME
+    description = E9_SUB_MISSION_COMMAND_DESC
+    icon = GFX_doctrine_milestone_operations_land
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = {
+        base = 1
+        modifier = {
+            factor = 2.2
+            original_tag = USA
+        }
+        modifier = {
+            factor = 1.5
+            original_tag = EUR
+        }
+        modifier = {
+            factor = 1.8
+            original_tag = UNI
+        }
+        modifier = {
+            factor = 1.3
+            original_tag = JAP
+        }
+    }
+    planning_speed = 0.1
+    coordination_bonus = 0.05
+    category_army = {
+        initiative = 0.01
+    }
+    command_power_gain = 0.05
+    rewards = {
+        tier1 = {
+            category_army = {
+                initiative = 0.01
+            }
+        }
+        tier2 = {
+            coordination_bonus = 0.05
+        }
+        tier3 = {
+            planning_speed = 0.05
+        }
+        tier4 = {
+            command_power_gain = 0.1
+        }
+        tier5 = {
+            army_speed_factor = 0.05
+        }
+    }
+}
+
+centralized_command = {
+    track = operations
+    name = E9_SUB_CENTRALIZED_COMMAND_NAME
+    description = E9_SUB_CENTRALIZED_COMMAND_DESC
+    icon = GFX_doctrine_milestone_operations_land
+    xp_cost = 100
+    xp_type = army
+    available = { always = yes }
+    visible = { always = yes }
+    ai_will_do = {
+        base = 1
+        modifier = {
+            factor = 2.3
+            original_tag = SOV
+        }
+        modifier = {
+            factor = 2
+            original_tag = CHI
+        }
+        modifier = {
+            factor = 1.8
+            original_tag = EEA
+        }
+        modifier = {
+            factor = 1.6
+            original_tag = GEU
+        }
+        modifier = {
+            factor = 1.6
+            original_tag = AFR
+        }
+    }
+    max_planning = 0.1
+    planning_speed = 0.1
+    coordination_bonus = 0.05
+    command_power_gain = 0.05
+    rewards = {
+        tier1 = {
+            max_planning = 0.05
+        }
+        tier2 = {
+            command_power_gain = 0.1
+        }
+        tier3 = {
+            planning_speed = 0.05
+        }
+        tier4 = {
+            coordination_bonus = 0.05
+        }
+        tier5 = {
+            max_planning = 0.05
+            land_reinforce_rate = 0.03
+        }
+    }
+}

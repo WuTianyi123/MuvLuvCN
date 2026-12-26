@@ -622,8 +622,8 @@ ideas = {
 				always = no
 			}
 			modifier = {
-				air_paradrop_attack_factor = 0.5
-				air_paradrop_defence_factor = 0.5
+#				air_paradrop_attack_factor = 0.5
+#				air_paradrop_defence_factor = 0.5
 				special_forces_min = 20
 			}
 		}
@@ -783,8 +783,8 @@ ideas = {
 				# production
 				production_factory_max_efficiency_factor = -0.1
 				production_factory_efficiency_gain_factor = -0.1
-				army_core_defence_factor = 0.05
-				land_reinforce_rate = 0.05
+#				army_core_defence_factor = 0.05
+#				land_reinforce_rate = 0.05
 				war_support_factor = 0.15
 				stability_factor = -0.15
 				conscription_factor = 0.2

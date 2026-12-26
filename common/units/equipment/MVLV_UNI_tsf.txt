@@ -1876,7 +1876,7 @@ equipments = {
 		archetype = jeg_equipment
 		priority = 40
 		visual_level = 4
-		parent = jeg_equipment_T00F
+#		parent = jeg_equipment_T00F
 		is_convertable = yes
 		#Misc Abilities
 		maximum_speed = 20
@@ -1906,7 +1906,7 @@ equipments = {
 		archetype = jeg_equipment
 		priority = 40
 		visual_level = 1
-		parent = tsf_equipment_T00A
+#		parent = tsf_equipment_T00A
 		is_convertable = yes
 		#Misc Abilities
 		maximum_speed = 20
@@ -1936,7 +1936,7 @@ equipments = {
 		archetype = jeg_equipment
 		priority = 40
 		visual_level = 2
-		parent = tsf_equipment_T00C
+#		parent = tsf_equipment_T00C
 		is_convertable = yes
 		#Misc Abilities
 		maximum_speed = 19
@@ -1966,7 +1966,7 @@ equipments = {
 		archetype = jeg_equipment
 		priority = 40
 		visual_level = 3
-		parent = tsf_equipment_F-4JK
+#		parent = tsf_equipment_F-4JK
 		is_convertable = yes
 		#Misc Abilities
 		maximum_speed = 19

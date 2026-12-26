@@ -10,6 +10,7 @@
 # protect
 # influence
 CHI_area_priority = {
+	abort = { always = no }
 	allowed = {
 		original_tag = CHI
 	}
@@ -70,6 +71,7 @@ CHI_area_priority = {
 }
 
 CHI_defend_doctrine = {
+	abort = { always = no }
 	enable = {
 		original_tag = CHI
 		date > 1998.12.31
@@ -132,6 +134,7 @@ CHI_defend_doctrine = {
 }
 
 CHI_strategic_plan = {
+	abort = { always = no }
 	enable = {
 		tag = CHI
 		date > 1998.12.31

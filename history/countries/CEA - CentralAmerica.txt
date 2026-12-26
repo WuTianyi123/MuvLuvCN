@@ -138,7 +138,6 @@ if = {
 		MVLV_EnableBuilding_ammunition_plant = 1
 		MVLV_EnableBuilding_ammunition_silo = 1
 		###戦術###
-		human_combat_tactics = 1
 	}
 	add_tech_bonus = {
 		#工業バフ

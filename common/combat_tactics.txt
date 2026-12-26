@@ -385,9 +385,9 @@ tactic_delay = {
 	trigger = {
 			owner = {
 				OR = {
-					has_tech = delay
-					has_tech = sup_delay
-					has_tech = grand_battle_plan
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
 				}
 			}
 		is_attacker = no
@@ -408,9 +408,9 @@ tactic_delay = {
 			add = 4
 			owner = {
 				OR = {
-					has_tech = delay
-					has_tech = sup_delay
-					has_tech = grand_battle_plan
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
 				}
 			}
 		}
@@ -456,9 +456,9 @@ tactic_tactical_withdrawal = { #counters encirclement
 	trigger = {
 			owner = {
 				OR = {
-					has_tech = mass_motorization
-					has_tech = regimental_combat_teams1
-					has_tech = overwhelming_firepower1
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
+					has_doctrine = tsf_priority
 				}
 			}
 		is_attacker = no
@@ -483,9 +483,9 @@ tactic_tactical_withdrawal = { #counters encirclement
 			add = 4
 			owner = {
 				OR = {
-					has_tech = mass_motorization
-					has_tech = regimental_combat_teams1
-					has_tech = overwhelming_firepower1
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
+					has_doctrine = tsf_priority
 				}
 			}
 		}
@@ -615,11 +615,11 @@ tactic_breakthrough = { #counters ambush
 	trigger = {
 			owner = {
 				OR = {
-					has_tech = mechanised_offensive1
-					has_tech = blitzkrieg2
-					has_tech = overwhelming_firepower3
-					has_tech = night_assault_tactics
-					has_tech = breakthrough_priority 
+					has_doctrine = joint_operations
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
+					has_doctrine = defensive_warfare 
 				}
 			}
 		is_attacker = yes
@@ -644,11 +644,11 @@ tactic_breakthrough = { #counters ambush
 			add = 4
 			owner = {
 				OR = {
-					has_tech = mechanised_offensive1
-					has_tech = blitzkrieg2
-					has_tech = overwhelming_firepower3
-					has_tech = night_assault_tactics
-					has_tech = breakthrough_priority 
+					has_doctrine = joint_operations
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
+					has_doctrine = defensive_warfare 
 				}
 			}
 		}
@@ -694,10 +694,10 @@ tactic_blitz = {
 	trigger = {
 			owner = {
 				OR = {
-					has_tech = blitzkrieg1
-					has_tech = overwhelming_firepower2
-					has_tech = armored_operations
-					has_tech = deep_operations
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
+					has_doctrine = defensive_warfare
 				}
 			}
 		is_attacker = yes
@@ -724,10 +724,10 @@ tactic_blitz = {
 			add = 4
 			owner = {
 				OR = {
-					has_tech = blitzkrieg1
-					has_tech = overwhelming_firepower2
-					has_tech = armored_operations
-					has_tech = deep_operations
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
+					has_doctrine = defensive_warfare
 				}
 			}
 		}
@@ -754,11 +754,11 @@ tactic_elastic_defense = { #counters blitz
 	trigger = {
 			owner = {
 				OR = {
-					has_tech = elastic_defence
-					has_tech = dispersed_support
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
 					#has_tech = grand_mechanized_offensive
-					has_tech = infantry_offensive
-					has_tech = operational_concentration
+					has_doctrine = defensive_warfare
+					has_doctrine = defensive_warfare
 				}
 			}
 		is_attacker = no
@@ -783,11 +783,11 @@ tactic_elastic_defense = { #counters blitz
 			add = 4
 			owner = {
 				OR = {
-					has_tech = elastic_defence
-					has_tech = dispersed_support
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
 					#has_tech = grand_mechanized_offensive
-					has_tech = infantry_offensive
-					has_tech = operational_concentration
+					has_doctrine = defensive_warfare
+					has_doctrine = defensive_warfare
 				}
 			}
 		}
@@ -804,10 +804,10 @@ tactic_backhand_blow = { #counters breakthrough
 	trigger = {
 			owner = {
 				OR = {
-					has_tech = mass_motorization
-					has_tech = overwhelming_firepower1
-					has_tech = infantry_offensive
-					has_tech = continuous_offensive
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
+					has_doctrine = defensive_warfare
 				}
 			}
 		is_attacker = no
@@ -835,10 +835,10 @@ tactic_backhand_blow = { #counters breakthrough
 			add = 4
 			owner = {
 				OR = {
-					has_tech = mass_motorization
-					has_tech = overwhelming_firepower1
-					has_tech = infantry_offensive
-					has_tech = continuous_offensive
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
+					has_doctrine = defensive_warfare
 				}
 			}
 		}
@@ -1168,8 +1168,8 @@ tactic_human_wave_tactics = { #People's army attacker tactic
 	trigger = {
 			owner = {
 				OR = {
-					has_tech = assault_breakthrough
-					has_tech = peoples_army
+					has_doctrine = defensive_warfare
+					has_doctrine = defensive_warfare
 				}
 			}
 		is_attacker = yes
@@ -1192,8 +1192,8 @@ tactic_human_wave_tactics = { #People's army attacker tactic
 			add = 4
 			owner = {
 				OR = {
-					has_tech = assault_breakthrough
-					has_tech = peoples_army
+					has_doctrine = defensive_warfare
+					has_doctrine = defensive_warfare
 				}
 			}
 		}
@@ -1236,8 +1236,8 @@ tactic_infantry_charge = { #GBP -> Infantry attacker tactic
 	trigger = {
 			owner = {
 				OR = {
-					has_tech = regimental_combat_teams3
-					has_tech = infiltration_assault
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
 				}
 			}
 		is_attacker = yes
@@ -1258,8 +1258,8 @@ tactic_infantry_charge = { #GBP -> Infantry attacker tactic
 			add = 4
 			owner = {
 				OR = {
-					has_tech = regimental_combat_teams3
-					has_tech = infiltration_assault
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
 				}
 			}
 		}
@@ -1275,8 +1275,8 @@ tactic_planned_attack = { #GBP -> Armor attacker tactic
 	trigger = {
 			owner = {
 				OR = {
-					has_tech = regimental_combat_teams
-					has_tech = branch_interoperation
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
 				}
 			}
 		is_attacker = yes
@@ -1297,8 +1297,8 @@ tactic_planned_attack = { #GBP -> Armor attacker tactic
 			add = 4
 			owner = {
 				OR = {
-					has_tech = regimental_combat_teams
-					has_tech = branch_interoperation
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
 				}
 			}
 		}
@@ -1313,9 +1313,9 @@ tactic_relentless_assault = { #Deep battle attacker tactic
 	trigger = {
 			owner = {
 				OR = {
-					has_tech = regimental_combat_teams2
-					has_tech = night_assault_tactics
-					has_tech = large_front_operations
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
+					has_doctrine = defensive_warfare
 				}
 			}
 		is_attacker = yes
@@ -1336,9 +1336,9 @@ tactic_relentless_assault = { #Deep battle attacker tactic
 			add = 4
 			owner = {
 				OR = {
-					has_tech = regimental_combat_teams2
-					has_tech = night_assault_tactics
-					has_tech = large_front_operations
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
+					has_doctrine = defensive_warfare
 				}
 			}
 		}
@@ -1355,9 +1355,9 @@ tactic_unexpected_thrust = { #Mobile warfare attacker tactic
 	trigger = {
 			owner = {
 				OR = {
-					has_tech = mobile_infantry
-					has_tech = regimental_combat_teams1
-					has_tech = armored_operations
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
 				}
 			}
 		is_attacker = yes
@@ -1378,9 +1378,9 @@ tactic_unexpected_thrust = { #Mobile warfare attacker tactic
 			add = 4
 			owner = {
 				OR = {
-					has_tech = mobile_infantry
-					has_tech = regimental_combat_teams1
-					has_tech = armored_operations
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
 				}
 			}
 		}
@@ -1396,9 +1396,9 @@ tactic_overwhelming_fire = { # Counters Banzai charge
 	trigger = {
 			owner = {
 				OR = {
-					has_tech = mechanised_offensive
-					has_tech = blitzkrieg2
-					has_tech = attritional_containment
+					has_doctrine = joint_operations
+					has_doctrine = joint_operations
+					has_doctrine = defensive_warfare
 				}
 			}
 		is_attacker = no
@@ -1419,9 +1419,9 @@ tactic_overwhelming_fire = { # Counters Banzai charge
 			add = 4
 			owner = {
 				OR = {
-					has_tech = mechanised_offensive
-					has_tech = blitzkrieg2
-					has_tech = attritional_containment
+					has_doctrine = joint_operations
+					has_doctrine = joint_operations
+					has_doctrine = defensive_warfare
 				}
 			}
 		}
@@ -1437,9 +1437,9 @@ tactic_barrage = { #Superior firepower attacker tactic
 	trigger = {
 			owner = {
 				OR = {
-					has_tech = mechanised_offensive2
-					has_tech = superior_firepower
-					has_tech = attritional_containment
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
 				}
 			}
 		is_attacker = yes
@@ -1460,9 +1460,9 @@ tactic_barrage = { #Superior firepower attacker tactic
 			add = 4
 			owner = {
 				OR = {
-					has_tech = mechanised_offensive2
-					has_tech = superior_firepower
-					has_tech = attritional_containment
+					has_doctrine = joint_operations
+					has_doctrine = tsf_priority
+					has_doctrine = defensive_warfare
 				}
 			}
 		}

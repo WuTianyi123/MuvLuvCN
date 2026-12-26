@@ -1,5 +1,6 @@
 
 H21_defend_doctrine = {
+	abort = { always = no }
 	enable = {
 		original_tag = H21
 		date > 1998.12.31

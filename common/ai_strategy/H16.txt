@@ -1,6 +1,7 @@
 
 
 H16_defend_doctrine = {
+	abort = { always = no }
 	enable = {
 		original_tag = H16
 		date > 1998.12.31

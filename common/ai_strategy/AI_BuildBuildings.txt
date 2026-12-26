@@ -259,10 +259,12 @@ human_Build_bunkers_frontline = {
 }
 ###TODO：一线要塞沦陷后二线要塞建设
 human_bunkers_secondline = {
+	abort = { always = no }
 }
 
 #禁止新建造船厂 ##不知道为何，这没一点p用
 Not_building_dockyard = {
+	abort = { always = no }
 	enable = {
 		has_war = yes
 		date > 1998.12.31

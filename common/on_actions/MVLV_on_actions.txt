@@ -64,6 +64,50 @@ on_actions = {
 				country_event = mvlv_generic.1
 				country_event = mvlv_generic.98
 			}
+			# E9 doctrine startup assignment
+			every_country = {
+				if = {
+					limit = {
+						OR = {
+							tag = BET
+							is_in_faction_with = BET
+						}
+					}
+					set_grand_doctrine = beta_doctrine
+				}
+				else = {
+					if = {
+						limit = { OR = { tag = JAP tag = CHI tag = EEA tag = SOV } }
+						set_grand_doctrine = tsf_priority
+					}
+					else_if = {
+						limit = { tag = GEU }
+						set_grand_doctrine = defensive_warfare
+					}
+					else = {
+						set_grand_doctrine = joint_operations
+					}
+					if = {
+						limit = { OR = { tag = USA tag = UNI tag = SOV } }
+						set_grand_doctrine = strategic_strike
+					}
+					else = {
+						set_grand_doctrine = air_fire_support
+					}
+					if = {
+						limit = { OR = { tag = USA tag = UNI } }
+						set_grand_doctrine = amphibious_projection
+					}
+					else_if = {
+						limit = { OR = { tag = JAP tag = CHI } }
+						set_grand_doctrine = coastal_denial
+					}
+					else = {
+						set_grand_doctrine = sea_lane_defense
+					}
+					set_grand_doctrine = orbital_descent
+				}
+			}
 		}
 	}
 	on_state_control_changed = {
@@ -144,17 +188,26 @@ on_actions = {
 					}
 				}
 				FROM.FROM = {
-					remove_building = {
-						type = arms_factory
-						level = arms_factory_level
+					if = {
+						limit = { check_variable = { arms_factory_level > 0 } }
+						remove_building = {
+							type = arms_factory
+							level = arms_factory_level
+						}
 					}
-					remove_building = {
-						type = industrial_complex
-						level = industrial_complex_level
+					if = {
+						limit = { check_variable = { industrial_complex_level > 0 } }
+						remove_building = {
+							type = industrial_complex
+							level = industrial_complex_level
+						}
 					}
-					remove_building = {
-						type = dockyard
-						level = building_level@dockyard
+					if = {
+						limit = { check_variable = { building_level@dockyard > 0 } }
+						remove_building = {
+							type = dockyard
+							level = building_level@dockyard
+						}
 					}
 					人口清空 = yes
 					若为首都人口增加1000 = yes

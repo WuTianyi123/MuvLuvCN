@@ -128,7 +128,6 @@ if = {
 		MVLV_EnableBuilding_arms_factory = 1
 		MVLV_EnableBuilding_industrial_complex = 1
 		###戦術###
-		human_combat_tactics = 1
 	}
 	add_tech_bonus = {
 		#工業バフ

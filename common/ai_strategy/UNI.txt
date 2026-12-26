@@ -10,6 +10,7 @@
 # protect
 # influence
 UNI_mil_civ_factory_ratio = {
+	abort = { always = no }
 	allowed = {
 		original_tag = UNI
 	}
@@ -23,6 +24,7 @@ UNI_mil_civ_factory_ratio = {
 }
 
 UNI_area_priority = {
+	abort = { always = no }
 	allowed = {
 		original_tag = UNI
 	}
@@ -72,6 +74,7 @@ UNI_area_priority = {
 }
 
 UNI_strategic_plan = {
+	abort = { always = no }
 	enable = {
 		tag = UNI
 		date > 1998.12.31

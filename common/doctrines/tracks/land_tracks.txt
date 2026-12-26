@@ -1,0 +1,48 @@
+# E10 muvluvCN 1.20 land doctrine tracks - v4 (4-track design)
+
+armor = {
+    name = E9_TRACK_ARMOR
+    background = "GFX_mob_warfare_bg"
+    icon = "GFX_doctrine_milestone_armored_land"
+    icon_frame = "GFX_doctrine_decor_land"
+    mastery = {
+        multiplier = 8.0
+        sub_units = { medium_armor MVLV_combined_arms_battalion }
+    }
+}
+
+fire_support = {
+    name = E9_TRACK_FIRE_SUPPORT
+    background = "GFX_sup_firepower_bg"
+    icon = "GFX_doctrine_milestone_artillery_land"
+    icon_frame = "GFX_doctrine_decor_land"
+    mastery = {
+        multiplier = 4.0
+        sub_units = {
+            artillery rocket_artillery artillery_brigade rocket_artillery_brigade
+            light_armor light_tank_recon modern_sp_anti_air_brigade railway_gun anti_tank
+        }
+    }
+}
+
+tsf = {
+    name = E9_TRACK_TSF
+    background = "GFX_tac_operation_bg"
+    icon = "GFX_E9_doctrine_tsf_priority"
+    icon_frame = "GFX_doctrine_decor_land"
+    mastery = {
+        multiplier = 5.0
+        categories = { category_MVLV_tsf category_MVLV_tsa category_MVLV_asa category_MVLV_xg }
+    }
+}
+
+operations = {
+    name = E9_TRACK_OPERATIONS
+    background = "GFX_grand_battleplan_bg"
+    icon = "GFX_doctrine_milestone_operations_land"
+    icon_frame = "GFX_doctrine_decor_land"
+    mastery = {
+        multiplier = 0.7
+        categories = { category_army }
+    }
+}

@@ -493,8 +493,8 @@ technologies = {
 				factor = 10
 				tag = GER
 
-				POL = { has_capitulated = yes }
-				GER = { has_war = yes }
+#				POL = { has_capitulated = yes }
+#				GER = { has_war = yes }
 			}
 			
 			modifier = {
@@ -800,9 +800,6 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
-		dependencies = {
-			motorised_infantry = 1
-		}
 
 		research_cost = 2
 		start_year = 1936
@@ -976,9 +973,6 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
-		dependencies = {
-			motorised_infantry = 1
-		}
 
 		research_cost = 2
 		start_year = 1936
@@ -1165,7 +1159,6 @@ technologies = {
 
 		dependencies = {
 			radio = 1
-			motorised_infantry = 1
 		}
 
 		research_cost = 2

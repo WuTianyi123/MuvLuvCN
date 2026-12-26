@@ -1,0 +1,90 @@
+# E7 aliases: game looks up these equipment-graphic entity names; clone the existing tsf_entity to satisfy them
+entity = {
+	clone = "tsf_entity"
+	name = "CHI_MVLV_tsf_battalion_3_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "CHI_MVLV_tsf_battalion_4_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "CHI_MVLV_tsf_battalion_5_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "CHI_MVLV_tsf_battalion_6_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "EEA_MVLV_tsf_battalion_3_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "EEA_MVLV_tsf_battalion_4_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "EEA_MVLV_tsf_battalion_5_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "EEA_MVLV_tsf_battalion_6_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "GEU_MVLV_tsf_battalion_3_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "GEU_MVLV_tsf_battalion_4_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "GEU_MVLV_tsf_battalion_5_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "GEU_MVLV_tsf_battalion_6_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "SOV_MVLV_tsf_battalion_2_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "SOV_MVLV_tsf_battalion_3_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "SOV_MVLV_tsf_battalion_4_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "SOV_MVLV_tsf_battalion_5_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "SOV_MVLV_tsf_battalion_6_entity"
+}
+
+entity = {
+	clone = "tsf_entity"
+	name = "TSF_entity"
+}

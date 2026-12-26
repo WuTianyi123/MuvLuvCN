@@ -39,8 +39,8 @@ state_category_construction_development = {
 							has_state_category = eight
 							has_state_category = nine
 							has_state_category = ten
-							has_state_category = eleven
-							has_state_category = twelve
+#							has_state_category = eleven
+#							has_state_category = twelve
 						}
 					}
 					NOT = { has_global_flag = state_category_construction_switch_on_kr }
@@ -80,7 +80,7 @@ state_category_construction_development = {
 		cost = 10
 		days_remove = 50#100
 		fire_only_once = no
-		allowed = { NOT = { has_global_flag = state_category_construction_switch_on_kr } }
+#		allowed = { NOT = { has_global_flag = state_category_construction_switch_on_kr } }
 		available = {
           	num_of_civilian_factories_available_for_projects > 5
 		}
@@ -302,8 +302,8 @@ state_category_construction_development = {
 					has_state_category = seven
 					has_state_category = eight
 					has_state_category = nine
-					has_state_category = ten
-					has_state_category = eleven
+#					has_state_category = ten
+#					has_state_category = eleven
 				}
 				NOT = { has_state_flag = state_category_construction_auto_start_flag }
 			}
@@ -333,8 +333,8 @@ state_category_construction_development = {
 					has_state_category = eight
 					has_state_category = nine
 					has_state_category = ten
-					has_state_category = eleven
-					has_state_category = twelve
+#					has_state_category = eleven
+#					has_state_category = twelve
 				}
 				NOT = { has_state_flag = state_category_construction_auto_start_flag }
 			}
@@ -355,99 +355,99 @@ state_category_construction_development = {
 					if = {
 						limit = {
 							OR = {
-							has_state_category = zero_island
+#							has_state_category = zero_island
 							has_state_category = wasteland
-							has_state_category = zero
+#							has_state_category = zero
 						}
 						}
 					clr_state_flag = state_category_construction_start_flag
-					set_state_category = one
+#					set_state_category = one
 					}
 					else_if = {
 						limit = {
 							OR = {
-						has_state_category = one_island
-						has_state_category = one
+#						has_state_category = one_island
+#						has_state_category = one
 					}
 				}
 				clr_state_flag = state_category_construction_start_flag
-					set_state_category = two 
+#					set_state_category = two 
 				}
 
 				else_if = {
 						limit = {
-						has_state_category = two 
+#						has_state_category = two 
 					}
 					clr_state_flag = state_category_construction_start_flag
-					set_state_category = three
+#					set_state_category = three
 				}
 
 				else_if = {
 						limit = {
-						has_state_category = three
+#						has_state_category = three
 				}
 				clr_state_flag = state_category_construction_start_flag
-					set_state_category = four
+#					set_state_category = four
 				}
 
 				else_if = {
 						limit = {
-						has_state_category = four
+#						has_state_category = four
 					}
 					clr_state_flag = state_category_construction_start_flag
-					set_state_category = five
+#					set_state_category = five
 				}
 
 				else_if = {
 						limit = {	
-						has_state_category = five
+#						has_state_category = five
 					}
 					clr_state_flag = state_category_construction_start_flag
-					set_state_category = six
+#					set_state_category = six
 				}
 
 				else_if = {
 						limit = {
-						has_state_category = six
+#						has_state_category = six
 					}
 					clr_state_flag = state_category_construction_start_flag
-					set_state_category = seven
+#					set_state_category = seven
 				}
 
 				else_if = {
 						limit = {
-						has_state_category = seven
+#						has_state_category = seven
 					}
 					clr_state_flag = state_category_construction_start_flag
-					set_state_category = eight
+#					set_state_category = eight
 				}	
 				else_if = {
 					limit = {
-						has_state_category = eight
+#						has_state_category = eight
 					}
 				clr_state_flag = state_category_construction_start_flag
-				set_state_category = nine
+#				set_state_category = nine
 				}
 				else_if = {
 					limit = {
-						has_state_category = nine
+#						has_state_category = nine
 					}
 				clr_state_flag = state_category_construction_start_flag
-				set_state_category = ten
+#				set_state_category = ten
 				}
 				else_if = {
 					limit = {
-					has_state_category = ten
+#					has_state_category = ten
 				}
 				clr_state_flag = state_category_construction_start_flag
-				set_state_category = eleven
+#				set_state_category = eleven
 				}
 				else_if = {
 					limit = {
-					has_state_category = eleven
+#					has_state_category = eleven
 				}
 				clr_state_flag = state_category_construction_start_flag
-				set_state_category = twelve
+#				set_state_category = twelve
 				}
 			}			
 		}

@@ -1,10 +1,7 @@
 #All Hive templates is merged to here.
 #全ハイヴのテンプレートファイルをここにマージしました。
 beta_tank = {
-	roles = {
-		beta_tank
-		beta_flontline
-	}
+	role = beta_tank
 	available_for = {
 		BET
 		H02
@@ -33,7 +30,7 @@ beta_tank = {
 		H25
 		H26
 	}
-	match_to_count = 1
+#	match_to_count = 1
 	upgrade_prio = {
 		factor = 0.01
 	}
@@ -41,22 +38,22 @@ beta_tank = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.01
-		}
-		target_width = 20
-		width_weight = 1
-		column_swap_factor = 0.5
+#		production_prio = {
+#			factor = 0.01
+#		}
+#		target_width = 20
+#		width_weight = 1
+#		column_swap_factor = 0.5
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_beta_tank = 20
 			}
 		}
-		allowed_types = {
-			infantry
-		}
+#		allowed_types = {
+#			infantry
+#		}
 	}
 }
 
@@ -92,31 +89,28 @@ beta_warrior = {
 	upgrade_prio = {
 		factor = 0.01
 	}
-	roles = {
-		beta_warrior
-		beta_flontline
-	}
-	match_to_count = 0.5
+	role = beta_warrior
+#	match_to_count = 0.5
 	beta_warrior_default = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.02
-		}
-		target_width = 20
-		width_weight = 1
-		column_swap_factor = 0.5
+#		production_prio = {
+#			factor = 0.02
+#		}
+#		target_width = 20
+#		width_weight = 1
+#		column_swap_factor = 0.5
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_beta_warrior = 10
 			}
 		}
-		allowed_types = {
-			infantry
-		}
+#		allowed_types = {
+#			infantry
+#		}
 	}
 }
 
@@ -149,34 +143,31 @@ beta_soldier = {
 		H25
 		H26
 	}
-	roles = {
-		beta_soldier
-		beta_flontline
-	}
+	role = beta_soldier
 	upgrade_prio = {
 		factor = 0.01
 	}
-	match_to_count = 0.5
+#	match_to_count = 0.5
 	beta_soldier_default = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.01
-		}
-		target_width = 20
-		width_weight = 1
-		column_swap_factor = 0.5
+#		production_prio = {
+#			factor = 0.01
+#		}
+#		target_width = 20
+#		width_weight = 1
+#		column_swap_factor = 0.5
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_beta_soldier = 10
 			}
 		}
-		allowed_types = {
-			infantry
-		}
+#		allowed_types = {
+#			infantry
+#		}
 	}
 }
 
@@ -209,34 +200,31 @@ beta_grappler = {
 		H25
 		H26
 	}
-	roles = {
-		beta_grappler
-		beta_flontline
-	}
+	role = beta_grappler
 	upgrade_prio = {
 		factor = 0.01
 	}
-	match_to_count = 0.5
+#	match_to_count = 0.5
 	beta_grappler_default = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.02
-		}
-		target_width = 20
-		width_weight = 1
-		column_swap_factor = 0.5
+#		production_prio = {
+#			factor = 0.02
+#		}
+#		target_width = 20
+#		width_weight = 1
+#		column_swap_factor = 0.5
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_beta_grappler = 10
 			}
 		}
-		allowed_types = {
-			infantry
-		}
+#		allowed_types = {
+#			infantry
+#		}
 	}
 }
 
@@ -269,34 +257,31 @@ beta_destroyer = {
 		H25
 		H26
 	}
-	roles = {
-		beta_destroyer
-		beta_flontline
-	}
+	role = beta_destroyer
 	upgrade_prio = {
 		factor = 0.01
 	}
-	match_to_count = 0.5
+#	match_to_count = 0.5
 	beta_destroyer_default = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.01
-		}
-		target_width = 20
-		width_weight = 1
-		column_swap_factor = 0.5
+#		production_prio = {
+#			factor = 0.01
+#		}
+#		target_width = 20
+#		width_weight = 1
+#		column_swap_factor = 0.5
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_beta_destroyer = 10
 			}
 		}
-		allowed_types = {
-			infantry
-		}
+#		allowed_types = {
+#			infantry
+#		}
 	}
 }
 
@@ -329,34 +314,31 @@ beta_fort_BET = {
 		H25
 		H26
 	}
-	roles = {
-		beta_fort
-		beta_flontline
-	}
+	role = beta_fort
 	upgrade_prio = {
 		factor = 0.01
 	}
-	match_to_count = 0.5
+#	match_to_count = 0.5
 	beta_fort_default = {
 		upgrade_prio = {
 			factor = 0.01
 		}
-		production_prio = {
-			factor = 0.02
-		}
-		target_width = 40
-		width_weight = 1
-		column_swap_factor = 0.5
+#		production_prio = {
+#			factor = 0.02
+#		}
+#		target_width = 40
+#		width_weight = 1
+#		column_swap_factor = 0.5
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_beta_fort = 20
 			}
 		}
-		allowed_types = {
-			infantry
-		}
+#		allowed_types = {
+#			infantry
+#		}
 	}
 }
 
@@ -389,26 +371,24 @@ beta_hive_garrison = {
 		H25
 		H26
 	}
-	roles = {
-		beta_garrison
-	}
+	role = beta_garrison
 	upgrade_prio = {
 		factor = 0.5
 	}
-	match_to_count = 0.5
+#	match_to_count = 0.5
 	beta_hive_garrison_default = {
 		upgrade_prio = {
 			factor = 0.05
 		}
-		production_prio = {
-			factor = 0.01
-		}
-		target_width = 20
-		width_weight = 1
-		column_swap_factor = 0.5
+#		production_prio = {
+#			factor = 0.01
+#		}
+#		target_width = 20
+#		width_weight = 1
+#		column_swap_factor = 0.5
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_beta_soldier = 2				#combatwidth:2
 				#MVLV_beta_warrior = 3	#combatwidth:3
@@ -418,9 +398,9 @@ beta_hive_garrison = {
 				#MVLV_beta_fort = 1		#combatwidth:2
 			}
 		}
-		allowed_types = {
-			infantry
-		}
+#		allowed_types = {
+#			infantry
+#		}
 	}
 }
 
@@ -453,27 +433,24 @@ beta_large_mixed = {
 		H25
 		H26
 	}
-	roles = {
-		beta_large_mixed
-		beta_flontline
-	}
+	role = beta_large_mixed
 	upgrade_prio = {
 		factor = 0.5
 	}
-	match_to_count = 0.5
+#	match_to_count = 0.5
 	beta_large_mixed = {
 		upgrade_prio = {
 			factor = 0.05
 		}
-		production_prio = {
-			factor = 0.01
-		}
-		target_width = 42
-		width_weight = 1
-		column_swap_factor = 0.5
+#		production_prio = {
+#			factor = 0.01
+#		}
+#		target_width = 42
+#		width_weight = 1
+#		column_swap_factor = 0.5
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_beta_tank = 8				#combatwidth:8
 				MVLV_beta_destroyer = 2				#combatwidth:4
@@ -481,9 +458,9 @@ beta_large_mixed = {
 				MVLV_beta_fort = 2				#combatwidth:4
 			}
 		}
-		allowed_types = {
-			infantry
-		}
+#		allowed_types = {
+#			infantry
+#		}
 	}
 }
 
@@ -516,36 +493,33 @@ beta_small_mixed = {
 		H25
 		H26
 	}
-	roles = {
-		beta_small_mixed
-		beta_flontline
-	}
+	role = beta_small_mixed
 	upgrade_prio = {
 		factor = 0.5
 	}
-	match_to_count = 0.5
+#	match_to_count = 0.5
 	beta_small_mixed = {
 		upgrade_prio = {
 			factor = 0.05
 		}
-		production_prio = {
-			factor = 0.01
-		}
-		target_width = 21
-		width_weight = 1
-		column_swap_factor = 0.5
+#		production_prio = {
+#			factor = 0.01
+#		}
+#		target_width = 21
+#		width_weight = 1
+#		column_swap_factor = 0.5
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_beta_tank = 16				#combatwidth:16
 				MVLV_beta_grappler = 1				#combatwidth:2
 				MVLV_beta_soldier = 3				#combatwidth:3
 			}
 		}
-		allowed_types = {
-			infantry
-		}
+#		allowed_types = {
+#			infantry
+#		}
 	}
 }
 
@@ -578,34 +552,31 @@ beta_fort_destroyer = {
 		H25
 		H26
 	}
-	roles = {
-		beta_fort_destroyer
-		beta_flontline
-	}
+	role = beta_fort_destroyer
 	upgrade_prio = {
 		factor = 0.5
 	}
-	match_to_count = 0.5
+#	match_to_count = 0.5
 	beta_fort_destroyer = {
 		upgrade_prio = {
 			factor = 0.05
 		}
-		production_prio = {
-			factor = 0.01
-		}
-		target_width = 42
-		width_weight = 1
-		column_swap_factor = 0.5
+#		production_prio = {
+#			factor = 0.01
+#		}
+#		target_width = 42
+#		width_weight = 1
+#		column_swap_factor = 0.5
 		target_template = {
-			weight = 1
-			match_value = 10000
+#			weight = 1
+#			match_value = 10000
 			regiments = {
 				MVLV_beta_destroyer = 11				#combatwidth:22
 				MVLV_beta_fort = 10				#combatwidth:20
 			}
 		}
-		allowed_types = {
-			infantry
-		}
+#		allowed_types = {
+#			infantry
+#		}
 	}
 }

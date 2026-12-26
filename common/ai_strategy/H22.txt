@@ -1,4 +1,5 @@
 H22_defend_doctrine = {
+	abort = { always = no }
 	enable = {
 		original_tag = H22
 		date > 1998.12.31

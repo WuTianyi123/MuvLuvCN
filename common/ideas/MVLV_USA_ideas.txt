@@ -215,7 +215,7 @@ ideas = {
 				production_speed_buildings_factor = 0.15
 				consumer_goods_expected_value = 0.05
 				industrial_capacity_factory = 0.25
-				roduction_factory_start_efficiency_factor = 0.15
+#				roduction_factory_start_efficiency_factor = 0.15
 				production_factory_efficiency_gain_factor = 0.02
 			}
 		}

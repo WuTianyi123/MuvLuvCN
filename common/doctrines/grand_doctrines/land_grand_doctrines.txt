@@ -1,0 +1,312 @@
+# E10 muvluvCN 1.20 land Grand doctrines - v4 (4-track design)
+# 多兵种协同 / 战术机优先 / 要域・渐减
+
+joint_operations = {
+    folder = land
+    name = E9_GRAND_JOINT_OPERATIONS
+    description = E9_GRAND_JOINT_OPERATIONS_DESC
+    icon = GFX_doctrine_mobile_warfare_medium
+    available = {
+        NOT = { is_in_faction_with = BET }
+    }
+    visible = { always = yes }
+    xp_cost = 100
+    xp_type = army
+    ai_will_do = {
+        base = 1
+        modifier = {
+            factor = 2.5
+            original_tag = USA
+        }
+        modifier = {
+            factor = 2
+            original_tag = EUR
+        }
+        modifier = {
+            factor = 2.2
+            original_tag = UNI
+        }
+        modifier = {
+            factor = 1.2
+            original_tag = JAP
+        }
+        modifier = {
+            factor = 1.2
+            original_tag = CHI
+        }
+    }
+    tracks = { armor fire_support tsf operations }
+    max_track_columns = 4
+    planning_speed = 0.15
+    max_planning = 0.05
+    coordination_bonus = 0.1
+    army_speed_factor = 0.05
+    land_reinforce_rate = 0.02
+    category_MVLV_tsf = {
+        soft_attack = 0.03
+    }
+    category_MVLV_tsa = {
+        soft_attack = 0.03
+    }
+    category_MVLV_xg = {
+        soft_attack = 0.03
+    }
+    enable_tactic = tactic_planned_attack
+    enable_tactic = tactic_seize_bridge
+    enable_tactic = tactic_unexpected_thrust
+    milestones = {
+        {
+            medium_armor = {
+                breakthrough = 0.05
+                defense = 0.05
+            }
+            MVLV_combined_arms_battalion = {
+                breakthrough = 0.05
+                defense = 0.05
+            }
+            coordination_bonus = 0.05
+        }
+        {
+            artillery = {
+                soft_attack = 0.05
+            }
+            artillery_brigade = {
+                soft_attack = 0.05
+            }
+            light_armor = {
+                soft_attack = 0.05
+            }
+            light_tank_recon = {
+                defense = 0.05
+            }
+            modern_sp_anti_air_brigade = {
+                air_attack = 0.05
+            }
+            anti_tank = {
+                hard_attack = 0.05
+            }
+        }
+        {
+            category_MVLV_tsf = {
+                soft_attack = 0.05
+                breakthrough = 0.05
+            }
+            category_MVLV_tsa = {
+                soft_attack = 0.05
+            }
+            category_MVLV_xg = {
+                soft_attack = 0.05
+                breakthrough = 0.05
+            }
+        }
+        {
+            planning_speed = 0.1
+            coordination_bonus = 0.1
+            max_planning = 0.05
+        }
+    }
+}
+
+tsf_priority = {
+    folder = land
+    name = E9_GRAND_TSF_PRIORITY
+    description = E9_GRAND_TSF_PRIORITY_DESC
+    icon = GFX_E9_doctrine_tsf_priority
+    available = {
+        NOT = { is_in_faction_with = BET }
+    }
+    visible = { always = yes }
+    xp_cost = 100
+    xp_type = army
+    ai_will_do = {
+        base = 1
+        modifier = {
+            factor = 2.5
+            original_tag = SOV
+        }
+        modifier = {
+            factor = 2
+            original_tag = JAP
+        }
+        modifier = {
+            factor = 2
+            original_tag = EEA
+        }
+    }
+    tracks = { armor fire_support tsf operations }
+    max_track_columns = 4
+    category_MVLV_tsf = {
+        soft_attack = 0.05
+        hard_attack = 0.05
+        breakthrough = 0.05
+    }
+    category_MVLV_tsa = {
+        soft_attack = 0.05
+    }
+    category_MVLV_asa = {
+        breakthrough = 0.05
+    }
+    category_MVLV_xg = {
+        soft_attack = 0.05
+        hard_attack = 0.05
+        breakthrough = 0.05
+    }
+    army_speed_factor = 0.05
+    enable_tactic = tactic_unexpected_thrust
+    enable_tactic = tactic_breakthrough
+    milestones = {
+        {
+            medium_armor = {
+                breakthrough = 0.05
+                defense = 0.05
+            }
+            MVLV_combined_arms_battalion = {
+                breakthrough = 0.05
+                defense = 0.05
+            }
+        }
+        {
+            artillery = {
+                soft_attack = 0.05
+            }
+            artillery_brigade = {
+                soft_attack = 0.05
+            }
+            light_armor = {
+                soft_attack = 0.05
+            }
+            modern_sp_anti_air_brigade = {
+                air_attack = 0.05
+            }
+            anti_tank = {
+                hard_attack = 0.05
+            }
+        }
+        {
+            category_MVLV_tsf = {
+                max_organisation = 2
+                breakthrough = 0.05
+                soft_attack = 0.05
+                hard_attack = 0.05
+                combat_width = -0.05
+            }
+            category_MVLV_tsa = {
+                max_organisation = 2
+                soft_attack = 0.05
+            }
+            category_MVLV_asa = {
+                breakthrough = 0.05
+            }
+            category_MVLV_xg = {
+                breakthrough = 0.05
+            }
+        }
+        {
+            planning_speed = 0.1
+            max_planning = 0.05
+            coordination_bonus = 0.05
+        }
+    }
+}
+
+defensive_warfare = {
+    folder = land
+    name = E9_GRAND_DEFENSIVE_WARFARE
+    description = E9_GRAND_DEFENSIVE_WARFARE_DESC
+    icon = GFX_doctrine_grand_battleplan_medium
+    available = {
+        NOT = { is_in_faction_with = BET }
+    }
+    visible = { always = yes }
+    xp_cost = 100
+    xp_type = army
+    ai_will_do = {
+        base = 1
+        modifier = {
+            factor = 2.2
+            original_tag = CHI
+        }
+        modifier = {
+            factor = 2.4
+            original_tag = AFR
+        }
+        modifier = {
+            factor = 2.2
+            original_tag = GEU
+        }
+        modifier = {
+            factor = 1.7
+            original_tag = JAP
+        }
+        modifier = {
+            factor = 1.3
+            original_tag = EEA
+        }
+    }
+    tracks = { armor fire_support tsf operations }
+    max_track_columns = 4
+    dig_in_speed_factor = 0.2
+    land_reinforce_rate = 0.05
+    category_MVLV_tsa = {
+        defense = 0.05
+        max_organisation = 3
+    }
+    category_MVLV_tsf = {
+        defense = 0.05
+    }
+    category_MVLV_xg = {
+        defense = 0.05
+    }
+    enable_tactic = tactic_elastic_defense
+    enable_tactic = tactic_delay
+    milestones = {
+        {
+            medium_armor = {
+                defense = 0.05
+                max_organisation = 1
+            }
+            MVLV_combined_arms_battalion = {
+                defense = 0.05
+                max_organisation = 1
+            }
+        }
+        {
+            artillery = {
+                defense = 0.05
+            }
+            artillery_brigade = {
+                defense = 0.05
+            }
+            light_armor = {
+                defense = 0.05
+            }
+            light_tank_recon = {
+                defense = 0.05
+            }
+            modern_sp_anti_air_brigade = {
+                defense = 0.05
+            }
+            anti_tank = {
+                defense = 0.05
+            }
+            dig_in_speed_factor = 0.1
+        }
+        {
+            category_MVLV_tsf = {
+                defense = 0.05
+                max_organisation = 2
+            }
+            category_MVLV_tsa = {
+                defense = 0.05
+                max_organisation = 2
+            }
+            category_MVLV_xg = {
+                defense = 0.05
+            }
+        }
+        {
+            max_dig_in_factor = 0.1
+            land_reinforce_rate = 0.05
+        }
+    }
+}

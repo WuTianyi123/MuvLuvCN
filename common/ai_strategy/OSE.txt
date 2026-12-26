@@ -10,6 +10,7 @@
 # protect
 # influence
 OSE_area_priority = {
+	abort = { always = no }
 	enable = {
 		original_tag = OSE
 		date > 1998.12.31
@@ -57,6 +58,7 @@ OSE_area_priority = {
 }
 
 OSE_defend_doctrin = {
+	abort = { always = no }
 	enable = {
 		original_tag = OSE
 		date > 1998.12.31
@@ -104,6 +106,7 @@ OSE_defend_doctrin = {
 }
 
 OSE_strategic_plan = {
+	abort = { always = no }
 	enable = {
 		tag = OSE
 		date > 1998.12.31

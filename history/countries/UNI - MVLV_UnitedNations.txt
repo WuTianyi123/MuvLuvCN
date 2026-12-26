@@ -1815,7 +1815,6 @@ if = {
 		fighter = 1
 		MVLV_shell_tech = 1
 		###陸军ドクトリン
-		mobile_warfare = 1
 		#		MVLV_asa_1st = 1
 		#		MVLV_Manipulator_improvement = 1
 		#		MVLV_Carrying_ammunition_increase = 1
@@ -1829,7 +1828,6 @@ if = {
 		MVLV_EnableBuilding_ammunition_plant = 1
 		MVLV_EnableBuilding_ammunition_silo = 1
 		###戦術###
-		human_combat_tactics = 1
 	}
 	add_tech_bonus = {
 		#工業バフ

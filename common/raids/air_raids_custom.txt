@@ -52,7 +52,7 @@ types = {
 		    type = air
 		}
         unit_model = {
-            type = equipment
+#            type = equipment
         }
 
 		target_type = {
@@ -348,7 +348,7 @@ types = {
 		    type = air
 		}
         unit_model = {
-            type = equipment
+#            type = equipment
         }
 
 		unit_requirements = {
@@ -646,15 +646,15 @@ types = {
 				is_owned_by = FRA
 				is_fully_controlled_by = GER
 			}
-			FRA = {
-				has_government = democratic
-				is_in_faction_with = ENG
-				NOT = {
-					any_core_state = {
-						is_controlled_by = FRA
-					}
-				}
-			}
+#			FRA = {
+#				has_government = democratic
+#				is_in_faction_with = ENG
+#				NOT = {
+#					any_core_state = {
+#						is_controlled_by = FRA
+#					}
+#				}
+#			}
 		}
 		# Specific Target is visible
 		show_target = {
@@ -680,7 +680,7 @@ types = {
 		    type = air
 		}
         unit_model = {
-            type = equipment
+#            type = equipment
         }
 
 		unit_requirements = {
@@ -897,7 +897,7 @@ types = {
 		    type = air
 		}
         unit_model = {
-            type = equipment
+#            type = equipment
         }
 
 		unit_requirements = {
@@ -1194,7 +1194,7 @@ types = {
 		    type = air
 		}
         unit_model = {
-            type = equipment
+#            type = equipment
         }
 
 		unit_requirements = {
@@ -1491,7 +1491,7 @@ types = {
 		    type = air
 		}
         unit_model = {
-            type = equipment
+#            type = equipment
         }
 
 		unit_requirements = {
@@ -1803,7 +1803,7 @@ types = {
 		    type = air
 		}
         unit_model = {
-            type = equipment
+#            type = equipment
         }
 
 		unit_requirements = {

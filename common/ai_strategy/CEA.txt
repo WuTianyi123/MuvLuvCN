@@ -10,6 +10,7 @@
 # protect
 # influence
 CEA_area_priority = {
+	abort = { always = no }
 	enable = {
 		original_tag = CEA
 		date > 1998.12.31
@@ -57,6 +58,7 @@ CEA_area_priority = {
 }
 
 CEA_defend_doctrin = {
+	abort = { always = no }
 	enable = {
 		original_tag = CEA
 		date > 1998.12.31
@@ -114,6 +116,7 @@ CEA_defend_doctrin = {
 }
 
 CEA_strategic_plan = {
+	abort = { always = no }
 	enable = {
 		tag = CEA
 		date > 1998.12.31

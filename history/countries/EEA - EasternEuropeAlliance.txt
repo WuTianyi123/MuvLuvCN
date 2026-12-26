@@ -349,7 +349,6 @@ if = {
 		rocket_engines = 1
 		MVLV_shell_tech = 1
 		###陸军ドクトリン###
-		superior_firepower = 1
 		###TSF###
 		# UNI_basic_concept_research = 1
 		# UNI_assault_cannon_improvement_1 = 1
@@ -375,7 +374,6 @@ if = {
 		MVLV_EnableBuilding_ammunition_plant = 1
 		MVLV_EnableBuilding_ammunition_silo = 1
 		###戦術###
-		human_combat_tactics = 1
 		# #战术机
 		# MVLV_TSF_basic_concept_research=1
 		# MVLV_TSF_thruster_1_research=1

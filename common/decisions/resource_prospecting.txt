@@ -204,7 +204,7 @@ prospect_for_resources = {
 			modifier = {
 				factor = 20 #10 was the basic default AI weight before, meant for Chinas.
 				OR = {
-					is_literally_china = yes
+#					is_literally_china = yes
 					original_tag = MAN
 					original_tag = MEN
 					original_tag = JAP
@@ -615,7 +615,7 @@ prospect_for_resources = {
 			modifier = {
 				factor = 10 #5 was the basic default AI weight before, meant for Chinas.
 				OR = {
-					is_literally_china = yes
+#					is_literally_china = yes
 					original_tag = MAN
 					original_tag = MEN
 					original_tag = JAP
@@ -4449,7 +4449,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -4534,7 +4534,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -4620,7 +4620,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -4706,7 +4706,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -4796,7 +4796,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -4899,7 +4899,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -4985,7 +4985,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -5071,7 +5071,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -5189,7 +5189,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -5307,7 +5307,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -5421,7 +5421,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -5539,7 +5539,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -5769,7 +5769,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -5855,7 +5855,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -6137,7 +6137,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -6336,7 +6336,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -6424,7 +6424,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -6512,7 +6512,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -6599,7 +6599,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -6798,7 +6798,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -6886,7 +6886,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -7220,7 +7220,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -7309,7 +7309,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -7399,7 +7399,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -7494,7 +7494,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}
@@ -7588,7 +7588,7 @@ prospect_for_resources = {
 					AND = { #Ultimatum decisions are available and we should prio them
 						original_tag = SOV
 						OR = {
-							SOV_save_pp_for_manpower_trouble = yes
+#							SOV_save_pp_for_manpower_trouble = yes
 							SOV_we_want_to_send_ultimatums = yes
 						}
 					}

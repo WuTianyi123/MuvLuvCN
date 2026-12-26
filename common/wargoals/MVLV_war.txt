@@ -9,7 +9,7 @@ wargoal_types = {
 			
 		war_name = WAR_BETA_NAME
 
-		annex_threat_factor = 1.0
+#		annex_threat_factor = 1.0
 		threat = 1
 	}
 }

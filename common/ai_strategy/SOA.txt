@@ -10,6 +10,7 @@
 # protect
 # influence
 SOA_area_priority = {
+	abort = { always = no }
 	enable = {
 		original_tag = SOA
 		date > 1998.12.31
@@ -57,6 +58,7 @@ SOA_area_priority = {
 }
 
 SOA_defend_doctrin = {
+	abort = { always = no }
 	enable = {
 		original_tag = SOA
 		date > 1998.12.31
@@ -119,6 +121,7 @@ SOA_defend_doctrin = {
 }
 
 SOA_strategic_plan = {
+	abort = { always = no }
 	enable = {
 		tag = SOA
 		date > 1998.12.31

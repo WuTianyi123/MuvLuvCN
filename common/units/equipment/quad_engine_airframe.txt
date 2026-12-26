@@ -4,7 +4,7 @@ equipments = {
 	strat_bomber_equipment_1 = {
 		year = 1974
 
-		archetype = strat_bomber_equipment
+#		archetype = strat_bomber_equipment
 		priority = 140
 		
 		air_range = 14000

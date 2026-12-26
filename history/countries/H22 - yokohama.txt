@@ -7,12 +7,6 @@ add_dynamic_modifier = { modifier = "BETA战术改进" }
 	
 	set_technology = { #初期研究を定義
 		###陸軍ドクトリン###
-		pocket_defence = 1
-		defence_in_depth = 1
-		peoples_army = 1
-		human_infantry_offensive = 1
-		large_front_offensive = 1
-		beta_combat_tactics = 1
 		MVLV_beta_tec = 1
 		basic_train = 1
 		wartime_train = 1
