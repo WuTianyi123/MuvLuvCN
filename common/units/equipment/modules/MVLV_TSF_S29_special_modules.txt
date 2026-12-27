@@ -1,0 +1,1133 @@
+# V2.9 - 29 new families x three tiers = 87 modules; existing ICE 1-3 is untouched.
+# Separate category for every family -> different families can be combined.
+equipment_modules = {
+
+    # Mobilität: Auxiliary Thrusters
+    MVLV_TSF_S29_aux_thrusters_1 = {
+        category = MVLV_TSF_S29_aux_thrusters_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 5
+            fuel_consumption = 0.35
+        }
+        multiply_stats = {
+            maximum_speed = 0.07
+            breakthrough = 0.03
+            reliability = -0.025
+        }
+    }
+    MVLV_TSF_S29_aux_thrusters_2 = {
+        category = MVLV_TSF_S29_aux_thrusters_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 8.25
+            fuel_consumption = 0.497
+        }
+        multiply_stats = {
+            maximum_speed = 0.0994
+            breakthrough = 0.0426
+            reliability = -0.0355
+        }
+    }
+    MVLV_TSF_S29_aux_thrusters_3 = {
+        category = MVLV_TSF_S29_aux_thrusters_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 12.25
+            fuel_consumption = 0.6475
+        }
+        multiply_stats = {
+            maximum_speed = 0.1295
+            breakthrough = 0.0555
+            reliability = -0.04625
+        }
+    }
+
+    # Mobilität: Emergency Boost System
+    MVLV_TSF_S29_emergency_boost_1 = {
+        category = MVLV_TSF_S29_emergency_boost_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4.5
+            fuel_consumption = 0.5
+        }
+        multiply_stats = {
+            breakthrough = 0.11
+            maximum_speed = 0.035
+            reliability = -0.08
+        }
+    }
+    MVLV_TSF_S29_emergency_boost_2 = {
+        category = MVLV_TSF_S29_emergency_boost_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 7.42
+            fuel_consumption = 0.71
+        }
+        multiply_stats = {
+            breakthrough = 0.1562
+            maximum_speed = 0.0497
+            reliability = -0.1136
+        }
+    }
+    MVLV_TSF_S29_emergency_boost_3 = {
+        category = MVLV_TSF_S29_emergency_boost_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 11.03
+            fuel_consumption = 0.925
+        }
+        multiply_stats = {
+            breakthrough = 0.2035
+            maximum_speed = 0.06475
+            reliability = -0.148
+        }
+    }
+
+    # Mobilität: Jump Assistance
+    MVLV_TSF_S29_jump_assist_1 = {
+        category = MVLV_TSF_S29_jump_assist_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4
+            fuel_consumption = 0.2
+        }
+        multiply_stats = {
+            maximum_speed = 0.045
+            defense = 0.055
+            soft_attack = -0.025
+        }
+    }
+    MVLV_TSF_S29_jump_assist_2 = {
+        category = MVLV_TSF_S29_jump_assist_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 6.6
+            fuel_consumption = 0.284
+        }
+        multiply_stats = {
+            maximum_speed = 0.0639
+            defense = 0.0781
+            soft_attack = -0.0355
+        }
+    }
+    MVLV_TSF_S29_jump_assist_3 = {
+        category = MVLV_TSF_S29_jump_assist_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 9.8
+            fuel_consumption = 0.37
+        }
+        multiply_stats = {
+            maximum_speed = 0.08325
+            defense = 0.10175
+            soft_attack = -0.04625
+        }
+    }
+
+    # Mobilität: Terrain Adaptation
+    MVLV_TSF_S29_terrain_adapt_1 = {
+        category = MVLV_TSF_S29_terrain_adapt_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4.5
+        }
+        multiply_stats = {
+            maximum_speed = 0.055
+            reliability = 0.045
+            breakthrough = -0.05
+        }
+    }
+    MVLV_TSF_S29_terrain_adapt_2 = {
+        category = MVLV_TSF_S29_terrain_adapt_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 7.42
+        }
+        multiply_stats = {
+            maximum_speed = 0.0781
+            reliability = 0.0639
+            breakthrough = -0.071
+        }
+    }
+    MVLV_TSF_S29_terrain_adapt_3 = {
+        category = MVLV_TSF_S29_terrain_adapt_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 11.03
+        }
+        multiply_stats = {
+            maximum_speed = 0.10175
+            reliability = 0.08325
+            breakthrough = -0.0925
+        }
+    }
+
+    # Mobilität: Precision Gyro Stabilizers
+    MVLV_TSF_S29_gyro_stabilizers_1 = {
+        category = MVLV_TSF_S29_gyro_stabilizers_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4.2
+        }
+        multiply_stats = {
+            breakthrough = 0.075
+            defense = 0.06
+            maximum_speed = -0.035
+        }
+    }
+    MVLV_TSF_S29_gyro_stabilizers_2 = {
+        category = MVLV_TSF_S29_gyro_stabilizers_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 6.93
+        }
+        multiply_stats = {
+            breakthrough = 0.1065
+            defense = 0.0852
+            maximum_speed = -0.0497
+        }
+    }
+    MVLV_TSF_S29_gyro_stabilizers_3 = {
+        category = MVLV_TSF_S29_gyro_stabilizers_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 10.29
+        }
+        multiply_stats = {
+            breakthrough = 0.13875
+            defense = 0.111
+            maximum_speed = -0.06475
+        }
+    }
+
+    # Gefechtsführung: Advanced Target Tracking
+    MVLV_TSF_S29_target_tracker_1 = {
+        category = MVLV_TSF_S29_target_tracker_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 5
+        }
+        multiply_stats = {
+            hard_attack = 0.08
+            soft_attack = 0.05
+            reliability = -0.035
+        }
+    }
+    MVLV_TSF_S29_target_tracker_2 = {
+        category = MVLV_TSF_S29_target_tracker_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 8.25
+        }
+        multiply_stats = {
+            hard_attack = 0.1136
+            soft_attack = 0.071
+            reliability = -0.0497
+        }
+    }
+    MVLV_TSF_S29_target_tracker_3 = {
+        category = MVLV_TSF_S29_target_tracker_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 12.25
+        }
+        multiply_stats = {
+            hard_attack = 0.148
+            soft_attack = 0.0925
+            reliability = -0.06475
+        }
+    }
+
+    # Gefechtsführung: Multi-Target Acquisition
+    MVLV_TSF_S29_multi_target_1 = {
+        category = MVLV_TSF_S29_multi_target_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 5.5
+        }
+        multiply_stats = {
+            soft_attack = 0.09
+            air_attack = 0.09
+            breakthrough = -0.045
+        }
+    }
+    MVLV_TSF_S29_multi_target_2 = {
+        category = MVLV_TSF_S29_multi_target_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 9.07
+        }
+        multiply_stats = {
+            soft_attack = 0.1278
+            air_attack = 0.1278
+            breakthrough = -0.0639
+        }
+    }
+    MVLV_TSF_S29_multi_target_3 = {
+        category = MVLV_TSF_S29_multi_target_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 13.48
+        }
+        multiply_stats = {
+            soft_attack = 0.1665
+            air_attack = 0.1665
+            breakthrough = -0.08325
+        }
+    }
+
+    # Gefechtsführung: Ballistic Prediction Computer
+    MVLV_TSF_S29_ballistic_predictor_1 = {
+        category = MVLV_TSF_S29_ballistic_predictor_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 5.2
+        }
+        multiply_stats = {
+            ap_attack = 0.11
+            hard_attack = 0.06
+            maximum_speed = -0.035
+        }
+    }
+    MVLV_TSF_S29_ballistic_predictor_2 = {
+        category = MVLV_TSF_S29_ballistic_predictor_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 8.58
+        }
+        multiply_stats = {
+            ap_attack = 0.1562
+            hard_attack = 0.0852
+            maximum_speed = -0.0497
+        }
+    }
+    MVLV_TSF_S29_ballistic_predictor_3 = {
+        category = MVLV_TSF_S29_ballistic_predictor_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 12.74
+        }
+        multiply_stats = {
+            ap_attack = 0.2035
+            hard_attack = 0.111
+            maximum_speed = -0.06475
+        }
+    }
+
+    # Gefechtsführung: Tactical Combat Coordination
+    MVLV_TSF_S29_tactical_coordination_1 = {
+        category = MVLV_TSF_S29_tactical_coordination_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 5
+            initiative = 0.015
+        }
+        multiply_stats = {
+            breakthrough = 0.075
+            defense = 0.045
+            soft_attack = -0.035
+        }
+    }
+    MVLV_TSF_S29_tactical_coordination_2 = {
+        category = MVLV_TSF_S29_tactical_coordination_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 8.25
+            initiative = 0.0213
+        }
+        multiply_stats = {
+            breakthrough = 0.1065
+            defense = 0.0639
+            soft_attack = -0.0497
+        }
+    }
+    MVLV_TSF_S29_tactical_coordination_3 = {
+        category = MVLV_TSF_S29_tactical_coordination_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 12.25
+            initiative = 0.02775
+        }
+        multiply_stats = {
+            breakthrough = 0.13875
+            defense = 0.08325
+            soft_attack = -0.06475
+        }
+    }
+
+    # Schutz: Electronic Countermeasures
+    MVLV_TSF_S29_ecm_1 = {
+        category = MVLV_TSF_S29_ecm_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4.5
+        }
+        multiply_stats = {
+            defense = 0.1
+            soft_attack = -0.045
+        }
+    }
+    MVLV_TSF_S29_ecm_2 = {
+        category = MVLV_TSF_S29_ecm_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 7.42
+        }
+        multiply_stats = {
+            defense = 0.142
+            soft_attack = -0.0639
+        }
+    }
+    MVLV_TSF_S29_ecm_3 = {
+        category = MVLV_TSF_S29_ecm_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 11.03
+        }
+        multiply_stats = {
+            defense = 0.185
+            soft_attack = -0.08325
+        }
+    }
+
+    # Schutz: Active Defense System
+    MVLV_TSF_S29_active_defense_1 = {
+        category = MVLV_TSF_S29_active_defense_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 5.8
+        }
+        multiply_stats = {
+            defense = 0.12
+            maximum_speed = -0.045
+            reliability = -0.025
+        }
+    }
+    MVLV_TSF_S29_active_defense_2 = {
+        category = MVLV_TSF_S29_active_defense_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 9.57
+        }
+        multiply_stats = {
+            defense = 0.1704
+            maximum_speed = -0.0639
+            reliability = -0.0355
+        }
+    }
+    MVLV_TSF_S29_active_defense_3 = {
+        category = MVLV_TSF_S29_active_defense_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 14.21
+        }
+        multiply_stats = {
+            defense = 0.222
+            maximum_speed = -0.08325
+            reliability = -0.04625
+        }
+    }
+
+    # Schutz: Redundant Control Circuits
+    MVLV_TSF_S29_redundant_controls_1 = {
+        category = MVLV_TSF_S29_redundant_controls_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4
+        }
+        multiply_stats = {
+            reliability = 0.105
+            maximum_speed = -0.025
+        }
+    }
+    MVLV_TSF_S29_redundant_controls_2 = {
+        category = MVLV_TSF_S29_redundant_controls_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 6.6
+        }
+        multiply_stats = {
+            reliability = 0.1491
+            maximum_speed = -0.0355
+        }
+    }
+    MVLV_TSF_S29_redundant_controls_3 = {
+        category = MVLV_TSF_S29_redundant_controls_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 9.8
+        }
+        multiply_stats = {
+            reliability = 0.19425
+            maximum_speed = -0.04625
+        }
+    }
+
+    # Schutz: Automated Damage Control
+    MVLV_TSF_S29_damage_control_1 = {
+        category = MVLV_TSF_S29_damage_control_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4.4
+        }
+        multiply_stats = {
+            defense = 0.065
+            reliability = 0.075
+            breakthrough = -0.04
+        }
+    }
+    MVLV_TSF_S29_damage_control_2 = {
+        category = MVLV_TSF_S29_damage_control_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 7.26
+        }
+        multiply_stats = {
+            defense = 0.0923
+            reliability = 0.1065
+            breakthrough = -0.0568
+        }
+    }
+    MVLV_TSF_S29_damage_control_3 = {
+        category = MVLV_TSF_S29_damage_control_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 10.78
+        }
+        multiply_stats = {
+            defense = 0.12025
+            reliability = 0.13875
+            breakthrough = -0.074
+        }
+    }
+
+    # Schutz: Pilot Emergency System
+    MVLV_TSF_S29_pilot_escape_1 = {
+        category = MVLV_TSF_S29_pilot_escape_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 3.5
+            casualty_trickleback = 0.002
+        }
+        multiply_stats = {
+            reliability = 0.04
+            hard_attack = -0.035
+        }
+    }
+    MVLV_TSF_S29_pilot_escape_2 = {
+        category = MVLV_TSF_S29_pilot_escape_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 5.77
+            casualty_trickleback = 0.00284
+        }
+        multiply_stats = {
+            reliability = 0.0568
+            hard_attack = -0.0497
+        }
+    }
+    MVLV_TSF_S29_pilot_escape_3 = {
+        category = MVLV_TSF_S29_pilot_escape_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 8.58
+            casualty_trickleback = 0.0037
+        }
+        multiply_stats = {
+            reliability = 0.074
+            hard_attack = -0.06475
+        }
+    }
+
+    # Logistik: Extended Ammunition Feed
+    MVLV_TSF_S29_ammo_feeder_1 = {
+        category = MVLV_TSF_S29_ammo_feeder_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4.5
+        }
+        multiply_stats = {
+            soft_attack = 0.075
+            hard_attack = 0.045
+            reliability = -0.05
+        }
+    }
+    MVLV_TSF_S29_ammo_feeder_2 = {
+        category = MVLV_TSF_S29_ammo_feeder_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 7.42
+        }
+        multiply_stats = {
+            soft_attack = 0.1065
+            hard_attack = 0.0639
+            reliability = -0.071
+        }
+    }
+    MVLV_TSF_S29_ammo_feeder_3 = {
+        category = MVLV_TSF_S29_ammo_feeder_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 11.03
+        }
+        multiply_stats = {
+            soft_attack = 0.13875
+            hard_attack = 0.08325
+            reliability = -0.0925
+        }
+    }
+
+    # Logistik: Field Maintenance Module
+    MVLV_TSF_S29_field_maintenance_1 = {
+        category = MVLV_TSF_S29_field_maintenance_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4
+        }
+        multiply_stats = {
+            reliability = 0.11
+            maximum_speed = -0.025
+        }
+    }
+    MVLV_TSF_S29_field_maintenance_2 = {
+        category = MVLV_TSF_S29_field_maintenance_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 6.6
+        }
+        multiply_stats = {
+            reliability = 0.1562
+            maximum_speed = -0.0355
+        }
+    }
+    MVLV_TSF_S29_field_maintenance_3 = {
+        category = MVLV_TSF_S29_field_maintenance_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 9.8
+        }
+        multiply_stats = {
+            reliability = 0.2035
+            maximum_speed = -0.04625
+        }
+    }
+
+    # Logistik: Modular Spare Parts Kit
+    MVLV_TSF_S29_spare_parts_1 = {
+        category = MVLV_TSF_S29_spare_parts_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 3.3
+        }
+        multiply_stats = {
+            reliability = 0.075
+            defense = 0.025
+            breakthrough = -0.035
+        }
+    }
+    MVLV_TSF_S29_spare_parts_2 = {
+        category = MVLV_TSF_S29_spare_parts_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 5.44
+        }
+        multiply_stats = {
+            reliability = 0.1065
+            defense = 0.0355
+            breakthrough = -0.0497
+        }
+    }
+    MVLV_TSF_S29_spare_parts_3 = {
+        category = MVLV_TSF_S29_spare_parts_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 8.09
+        }
+        multiply_stats = {
+            reliability = 0.13875
+            defense = 0.04625
+            breakthrough = -0.06475
+        }
+    }
+
+    # Logistik: Fuel Optimization
+    MVLV_TSF_S29_fuel_optimizer_1 = {
+        category = MVLV_TSF_S29_fuel_optimizer_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4.5
+        }
+        multiply_stats = {
+            maximum_speed = 0.035
+            breakthrough = -0.045
+            reliability = 0.02
+            fuel_consumption = -0.15
+        }
+    }
+    MVLV_TSF_S29_fuel_optimizer_2 = {
+        category = MVLV_TSF_S29_fuel_optimizer_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 7.42
+        }
+        multiply_stats = {
+            maximum_speed = 0.0497
+            breakthrough = -0.0639
+            reliability = 0.0284
+            fuel_consumption = -0.213
+        }
+    }
+    MVLV_TSF_S29_fuel_optimizer_3 = {
+        category = MVLV_TSF_S29_fuel_optimizer_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 11.03
+        }
+        multiply_stats = {
+            maximum_speed = 0.06475
+            breakthrough = -0.08325
+            reliability = 0.037
+            fuel_consumption = -0.2775
+        }
+    }
+
+    # Logistik: Extended Sortie Package
+    MVLV_TSF_S29_extended_sortie_1 = {
+        category = MVLV_TSF_S29_extended_sortie_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4.2
+        }
+        multiply_stats = {
+            reliability = 0.055
+            defense = 0.05
+            maximum_speed = -0.04
+            fuel_consumption = -0.07
+        }
+    }
+    MVLV_TSF_S29_extended_sortie_2 = {
+        category = MVLV_TSF_S29_extended_sortie_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 6.93
+        }
+        multiply_stats = {
+            reliability = 0.0781
+            defense = 0.071
+            maximum_speed = -0.0568
+            fuel_consumption = -0.0994
+        }
+    }
+    MVLV_TSF_S29_extended_sortie_3 = {
+        category = MVLV_TSF_S29_extended_sortie_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 10.29
+        }
+        multiply_stats = {
+            reliability = 0.10175
+            defense = 0.0925
+            maximum_speed = -0.074
+            fuel_consumption = -0.1295
+        }
+    }
+
+    # Energie: Reinforced Power Supply
+    MVLV_TSF_S29_power_supply_1 = {
+        category = MVLV_TSF_S29_power_supply_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 5
+            fuel_consumption = 0.2
+        }
+        multiply_stats = {
+            soft_attack = 0.045
+            hard_attack = 0.045
+            defense = 0.035
+            reliability = -0.055
+        }
+    }
+    MVLV_TSF_S29_power_supply_2 = {
+        category = MVLV_TSF_S29_power_supply_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 8.25
+            fuel_consumption = 0.284
+        }
+        multiply_stats = {
+            soft_attack = 0.0639
+            hard_attack = 0.0639
+            defense = 0.0497
+            reliability = -0.0781
+        }
+    }
+    MVLV_TSF_S29_power_supply_3 = {
+        category = MVLV_TSF_S29_power_supply_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 12.25
+            fuel_consumption = 0.37
+        }
+        multiply_stats = {
+            soft_attack = 0.08325
+            hard_attack = 0.08325
+            defense = 0.06475
+            reliability = -0.10175
+        }
+    }
+
+    # Energie: Power Buffer System
+    MVLV_TSF_S29_capacitor_1 = {
+        category = MVLV_TSF_S29_capacitor_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4.8
+        }
+        multiply_stats = {
+            breakthrough = 0.065
+            reliability = 0.045
+            maximum_speed = -0.045
+        }
+    }
+    MVLV_TSF_S29_capacitor_2 = {
+        category = MVLV_TSF_S29_capacitor_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 7.92
+        }
+        multiply_stats = {
+            breakthrough = 0.0923
+            reliability = 0.0639
+            maximum_speed = -0.0639
+        }
+    }
+    MVLV_TSF_S29_capacitor_3 = {
+        category = MVLV_TSF_S29_capacitor_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 11.76
+        }
+        multiply_stats = {
+            breakthrough = 0.12025
+            reliability = 0.08325
+            maximum_speed = -0.08325
+        }
+    }
+
+    # Energie: High-Performance Cooling
+    MVLV_TSF_S29_cooling_1 = {
+        category = MVLV_TSF_S29_cooling_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4.5
+        }
+        multiply_stats = {
+            reliability = 0.12
+            maximum_speed = -0.035
+        }
+    }
+    MVLV_TSF_S29_cooling_2 = {
+        category = MVLV_TSF_S29_cooling_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 7.42
+        }
+        multiply_stats = {
+            reliability = 0.1704
+            maximum_speed = -0.0497
+        }
+    }
+    MVLV_TSF_S29_cooling_3 = {
+        category = MVLV_TSF_S29_cooling_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 11.03
+        }
+        multiply_stats = {
+            reliability = 0.222
+            maximum_speed = -0.06475
+        }
+    }
+
+    # Energie: Optimized Hydraulics
+    MVLV_TSF_S29_hydraulics_1 = {
+        category = MVLV_TSF_S29_hydraulics_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4.5
+        }
+        multiply_stats = {
+            breakthrough = 0.065
+            maximum_speed = 0.035
+            reliability = -0.065
+        }
+    }
+    MVLV_TSF_S29_hydraulics_2 = {
+        category = MVLV_TSF_S29_hydraulics_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 7.42
+        }
+        multiply_stats = {
+            breakthrough = 0.0923
+            maximum_speed = 0.0497
+            reliability = -0.0923
+        }
+    }
+    MVLV_TSF_S29_hydraulics_3 = {
+        category = MVLV_TSF_S29_hydraulics_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 11.03
+        }
+        multiply_stats = {
+            breakthrough = 0.12025
+            maximum_speed = 0.06475
+            reliability = -0.12025
+        }
+    }
+
+    # Energie: System Overclock Control
+    MVLV_TSF_S29_overclock_1 = {
+        category = MVLV_TSF_S29_overclock_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 5.8
+            fuel_consumption = 0.3
+        }
+        multiply_stats = {
+            soft_attack = 0.13
+            hard_attack = 0.11
+            breakthrough = 0.1
+            reliability = -0.14
+        }
+    }
+    MVLV_TSF_S29_overclock_2 = {
+        category = MVLV_TSF_S29_overclock_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 9.57
+            fuel_consumption = 0.426
+        }
+        multiply_stats = {
+            soft_attack = 0.1846
+            hard_attack = 0.1562
+            breakthrough = 0.142
+            reliability = -0.1988
+        }
+    }
+    MVLV_TSF_S29_overclock_3 = {
+        category = MVLV_TSF_S29_overclock_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 14.21
+            fuel_consumption = 0.555
+        }
+        multiply_stats = {
+            soft_attack = 0.2405
+            hard_attack = 0.2035
+            breakthrough = 0.185
+            reliability = -0.259
+        }
+    }
+
+    # Spezialoperationen: Signature Reduction
+    MVLV_TSF_S29_stealth_1 = {
+        category = MVLV_TSF_S29_stealth_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 5
+            recon = 0.015
+        }
+        multiply_stats = {
+            defense = 0.1
+            maximum_speed = -0.03
+            soft_attack = -0.035
+        }
+    }
+    MVLV_TSF_S29_stealth_2 = {
+        category = MVLV_TSF_S29_stealth_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 8.25
+            recon = 0.0213
+        }
+        multiply_stats = {
+            defense = 0.142
+            maximum_speed = -0.0426
+            soft_attack = -0.0497
+        }
+    }
+    MVLV_TSF_S29_stealth_3 = {
+        category = MVLV_TSF_S29_stealth_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 12.25
+            recon = 0.02775
+        }
+        multiply_stats = {
+            defense = 0.185
+            maximum_speed = -0.0555
+            soft_attack = -0.06475
+        }
+    }
+
+    # Spezialoperationen: BETA Early Warning
+    MVLV_TSF_S29_beta_warning_1 = {
+        category = MVLV_TSF_S29_beta_warning_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4.8
+            recon = 0.04
+        }
+        multiply_stats = {
+            defense = 0.08
+            breakthrough = -0.035
+        }
+    }
+    MVLV_TSF_S29_beta_warning_2 = {
+        category = MVLV_TSF_S29_beta_warning_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 7.92
+            recon = 0.0568
+        }
+        multiply_stats = {
+            defense = 0.1136
+            breakthrough = -0.0497
+        }
+    }
+    MVLV_TSF_S29_beta_warning_3 = {
+        category = MVLV_TSF_S29_beta_warning_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 11.76
+            recon = 0.074
+        }
+        multiply_stats = {
+            defense = 0.148
+            breakthrough = -0.06475
+        }
+    }
+
+    # Spezialoperationen: Close Combat Assistance
+    MVLV_TSF_S29_melee_assist_1 = {
+        category = MVLV_TSF_S29_melee_assist_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4.2
+        }
+        multiply_stats = {
+            breakthrough = 0.1
+            hard_attack = 0.025
+            defense = -0.06
+        }
+    }
+    MVLV_TSF_S29_melee_assist_2 = {
+        category = MVLV_TSF_S29_melee_assist_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 6.93
+        }
+        multiply_stats = {
+            breakthrough = 0.142
+            hard_attack = 0.0355
+            defense = -0.0852
+        }
+    }
+    MVLV_TSF_S29_melee_assist_3 = {
+        category = MVLV_TSF_S29_melee_assist_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 10.29
+        }
+        multiply_stats = {
+            breakthrough = 0.185
+            hard_attack = 0.04625
+            defense = -0.111
+        }
+    }
+
+    # Spezialoperationen: Command Support Suite
+    MVLV_TSF_S29_command_support_1 = {
+        category = MVLV_TSF_S29_command_support_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 4.8
+            initiative = 0.02
+        }
+        multiply_stats = {
+            defense = 0.05
+            breakthrough = 0.045
+            reliability = -0.025
+        }
+    }
+    MVLV_TSF_S29_command_support_2 = {
+        category = MVLV_TSF_S29_command_support_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 7.92
+            initiative = 0.0284
+        }
+        multiply_stats = {
+            defense = 0.071
+            breakthrough = 0.0639
+            reliability = -0.0355
+        }
+    }
+    MVLV_TSF_S29_command_support_3 = {
+        category = MVLV_TSF_S29_command_support_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 11.76
+            initiative = 0.037
+        }
+        multiply_stats = {
+            defense = 0.0925
+            breakthrough = 0.08325
+            reliability = -0.04625
+        }
+    }
+
+    # Spezialoperationen: Combat Data Recorder
+    MVLV_TSF_S29_combat_recorder_1 = {
+        category = MVLV_TSF_S29_combat_recorder_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 3.5
+            recon = 0.012
+        }
+        multiply_stats = {
+            defense = 0.035
+            reliability = 0.065
+            maximum_speed = -0.025
+        }
+    }
+    MVLV_TSF_S29_combat_recorder_2 = {
+        category = MVLV_TSF_S29_combat_recorder_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 5.77
+            recon = 0.01704
+        }
+        multiply_stats = {
+            defense = 0.0497
+            reliability = 0.0923
+            maximum_speed = -0.0355
+        }
+    }
+    MVLV_TSF_S29_combat_recorder_3 = {
+        category = MVLV_TSF_S29_combat_recorder_type
+        sfx = sfx_ui_sd_module_turret
+        add_stats = {
+            build_cost_ic = 8.58
+            recon = 0.0222
+        }
+        multiply_stats = {
+            defense = 0.06475
+            reliability = 0.12025
+            maximum_speed = -0.04625
+        }
+    }
+}

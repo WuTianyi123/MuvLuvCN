@@ -148,6 +148,123 @@ equipments = {
 		# 	MVLV_TSF_slot_8 = empty
 		# 	MVLV_TSF_slot_9 = empty
 		# }
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_0 = {
 		abbreviation = "MVLV_TSF0"
@@ -156,6 +273,123 @@ equipments = {
 		archetype = MVLV_TSF_chassis
 		priority = 5
 		module_slots = inherit
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_1_light = {
 		abbreviation = "MVLV_TSF1_L"
@@ -253,7 +487,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			#MVLV_TSF_sp_slot_2 = {
 			#	required = no
@@ -332,6 +596,123 @@ equipments = {
 		# 	MVLV_TSF_special_type_slot_3 = MVLV_TSF_ex_ammo_0
 		# 	MVLV_TSF_special_type_slot_4 = MVLV_TSF_ex_ammo_0
 		# }
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_1_heavy = {
 		abbreviation = "MVLV_TSF1_H"
@@ -429,7 +810,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_2 = {
 				required = no
@@ -446,7 +857,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_3 = {
 				required = no
@@ -463,7 +904,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			#MVLV_TSF_sp_slot_4 = {
 			#	required = no
@@ -544,6 +1015,123 @@ equipments = {
 		# 	MVLV_TSF_special_type_slot_3 = MVLV_TSF_ex_ammo_0
 		# 	MVLV_TSF_special_type_slot_4 = MVLV_TSF_ex_ammo_0
 		# }
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_2_light_normal = {
 		abbreviation = "MVLV_TSF2_LN"
@@ -641,7 +1229,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_2 = {
 				required = no
@@ -658,7 +1276,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_3 = {
 				required = no
@@ -675,7 +1323,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			#MVLV_TSF_sp_slot_4 = {
 			#	required = no
@@ -743,6 +1421,123 @@ equipments = {
 		armor_value = 30		#50
 		hardness = 0.3
 		#experience_loss_factor = 0.05
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_2_light_high_mobility = {
 		abbreviation = "MVLV_TSF2_LM"
@@ -840,7 +1635,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			#MVLV_TSF_sp_slot_2 = {
 			#	required = no
@@ -955,6 +1780,123 @@ equipments = {
 		# 	MVLV_TSF_special_type_slot_3 = MVLV_TSF_ex_ammo_0
 		# 	MVLV_TSF_special_type_slot_4 = MVLV_TSF_ex_ammo_0
 		# }
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_2_heavy_normal = {
 		abbreviation = "MVLV_TSF2_HN"
@@ -1052,7 +1994,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_2 = {
 				required = no
@@ -1069,7 +2041,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_3 = {
 				required = no
@@ -1086,7 +2088,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_4 = {
 				required = no
@@ -1103,7 +2135,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_5 = {
 				required = no
@@ -1120,7 +2182,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			# MVLV_TSF_sp_slot_6 = {
 			# 	required = no
@@ -1201,6 +2293,123 @@ equipments = {
 		# 	MVLV_TSF_special_type_slot_3 = MVLV_TSF_ex_ammo_0
 		# 	MVLV_TSF_special_type_slot_4 = MVLV_TSF_ex_ammo_0
 		# }
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_2_heavy_high_mobility = {
 		abbreviation = "MVLV_TSF2_HM"
@@ -1298,7 +2507,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_2 = {
 				required = no
@@ -1315,7 +2554,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			#MVLV_TSF_sp_slot_3 = {
 			#	required = no
@@ -1448,6 +2717,123 @@ equipments = {
 		# 	MVLV_TSF_special_type_slot_3 = MVLV_TSF_ex_ammo_0
 		# 	MVLV_TSF_special_type_slot_4 = MVLV_TSF_ex_ammo_0
 		# }
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_3_light_normal = {
 		abbreviation = "MVLV_TSF3_LN"
@@ -1545,7 +2931,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_2 = {
 				required = no
@@ -1562,7 +2978,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_3 = {
 				required = no
@@ -1579,7 +3025,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_4 = {
 				required = no
@@ -1596,7 +3072,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_5 = {
 				required = no
@@ -1613,7 +3119,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			#MVLV_TSF_sp_slot_6 = {
 			#	required = no
@@ -1682,6 +3218,123 @@ equipments = {
 		#experience_loss_factor = 0.05
 		armor_value = 40		#70
 		hardness = 0.4
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_3_light_high_mobility = {
 		abbreviation = "MVLV_TSF3_LM"
@@ -1779,7 +3432,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_2 = {
 				required = no
@@ -1796,7 +3479,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			#MVLV_TSF_sp_slot_3 = {
 			#	required = no
@@ -1917,6 +3630,123 @@ equipments = {
 		# default_morale = -0.6
 		experience_loss_factor = 0.1
 		# experience_loss_factor = 0.05
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_3_heavy_normal = {
 		abbreviation = "MVLV_TSF3_HN"
@@ -2014,7 +3844,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_2 = {
 				required = no
@@ -2031,7 +3891,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_3 = {
 				required = no
@@ -2048,7 +3938,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_4 = {
 				required = no
@@ -2065,7 +3985,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_5 = {
 				required = no
@@ -2082,7 +4032,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_6 = {
 				required = no
@@ -2099,7 +4079,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_7 = {
 				required = no
@@ -2116,7 +4126,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 		}
 		module_count_limit = {
@@ -2169,6 +4209,123 @@ equipments = {
 		max_organisation = 0.2
 		default_morale = 0.1
 		#experience_loss_factor = 0.05
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_3_heavy_high_mobility = {
 		abbreviation = "MVLV_TSF3_HM"
@@ -2266,7 +4423,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_2 = {
 				required = no
@@ -2283,7 +4470,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_3 = {
 				required = no
@@ -2300,7 +4517,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			#MVLV_TSF_sp_slot_4 = {
 			#	required = no
@@ -2439,6 +4686,123 @@ equipments = {
 		default_morale = 0.1
 		experience_loss_factor = 0.1
 		# experience_loss_factor = 0.05
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_3_light_normal_stealth = {
 		abbreviation = "MVLV_TSF3_LN"
@@ -2536,7 +4900,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_2 = {
 				required = no
@@ -2553,7 +4947,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_3 = {
 				required = no
@@ -2570,7 +4994,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_4 = {
 				required = no
@@ -2587,7 +5041,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_5 = {
 				required = no
@@ -2604,7 +5088,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_6 = {
 				required = no
@@ -2621,7 +5135,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 		}
 		module_count_limit = {
@@ -2673,6 +5217,123 @@ equipments = {
 		hardness = 0.4
 		# default_morale = -0.6
 		#experience_loss_factor = 0.05
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_3_light_high_mobility_stealth = {
 		abbreviation = "MVLV_TSF3_LM"
@@ -2770,7 +5431,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_2 = {
 				required = no
@@ -2787,7 +5478,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_3 = {
 				required = no
@@ -2804,7 +5525,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_4 = {
 				required = no
@@ -2821,7 +5572,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_5 = {
 				required = no
@@ -2838,7 +5619,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_6 = {
 				required = no
@@ -2855,7 +5666,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 		}
 		module_count_limit = {
@@ -2908,6 +5749,123 @@ equipments = {
 		# default_morale = -0.6
 		experience_loss_factor = 0.1
 		# experience_loss_factor = 0.05
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_3_heavy_normal_stealth = {
 		abbreviation = "MVLV_TSF3_HN"
@@ -3005,7 +5963,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_2 = {
 				required = no
@@ -3022,7 +6010,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_3 = {
 				required = no
@@ -3039,7 +6057,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_4 = {
 				required = no
@@ -3056,7 +6104,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_5 = {
 				required = no
@@ -3073,7 +6151,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_6 = {
 				required = no
@@ -3090,7 +6198,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_7 = {
 				required = no
@@ -3107,7 +6245,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_8 = {
 				required = no
@@ -3124,7 +6292,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 		}
 		module_count_limit = {
@@ -3177,6 +6375,123 @@ equipments = {
 		max_organisation = 0.2
 		default_morale = 0.1
 		#experience_loss_factor = 0.05
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_3_heavy_high_mobility_stealth = {
 		abbreviation = "MVLV_TSF3_HM"
@@ -3274,7 +6589,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_2 = {
 				required = no
@@ -3291,7 +6636,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_3 = {
 				required = no
@@ -3308,7 +6683,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_4 = {
 				required = no
@@ -3325,7 +6730,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_5 = {
 				required = no
@@ -3342,7 +6777,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_6 = {
 				required = no
@@ -3359,7 +6824,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_7 = {
 				required = no
@@ -3376,7 +6871,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_8 = {
 				required = no
@@ -3393,7 +6918,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 		}
 		module_count_limit = {
@@ -3447,6 +7002,123 @@ equipments = {
 		default_morale = 0.1
 		experience_loss_factor = 0.1
 		# experience_loss_factor = 0.05
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 	MVLV_TSF_classis_4 = {
 		abbreviation = "MVLV_TSF4"
@@ -3544,7 +7216,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_2 = {
 				required = no
@@ -3561,7 +7263,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_3 = {
 				required = no
@@ -3578,7 +7310,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_4 = {
 				required = no
@@ -3595,7 +7357,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_5 = {
 				required = no
@@ -3612,7 +7404,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_6 = {
 				required = no
@@ -3629,7 +7451,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_7 = {
 				required = no
@@ -3646,7 +7498,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_8 = {
 				required = no
@@ -3663,7 +7545,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			MVLV_TSF_sp_slot_9 = {
 				required = no
@@ -3680,7 +7592,37 @@ equipments = {
 					MVLV_TSF_fire_control_upd_type
 					MVLV_TSF_sp_type
 					MVLV_TSF_reactive_armor_type
-				}
+				
+					MVLV_TSF_S29_active_defense_type
+					MVLV_TSF_S29_ammo_feeder_type
+					MVLV_TSF_S29_aux_thrusters_type
+					MVLV_TSF_S29_ballistic_predictor_type
+					MVLV_TSF_S29_beta_warning_type
+					MVLV_TSF_S29_capacitor_type
+					MVLV_TSF_S29_combat_recorder_type
+					MVLV_TSF_S29_command_support_type
+					MVLV_TSF_S29_cooling_type
+					MVLV_TSF_S29_damage_control_type
+					MVLV_TSF_S29_ecm_type
+					MVLV_TSF_S29_emergency_boost_type
+					MVLV_TSF_S29_extended_sortie_type
+					MVLV_TSF_S29_field_maintenance_type
+					MVLV_TSF_S29_fuel_optimizer_type
+					MVLV_TSF_S29_gyro_stabilizers_type
+					MVLV_TSF_S29_hydraulics_type
+					MVLV_TSF_S29_jump_assist_type
+					MVLV_TSF_S29_melee_assist_type
+					MVLV_TSF_S29_multi_target_type
+					MVLV_TSF_S29_overclock_type
+					MVLV_TSF_S29_pilot_escape_type
+					MVLV_TSF_S29_power_supply_type
+					MVLV_TSF_S29_redundant_controls_type
+					MVLV_TSF_S29_spare_parts_type
+					MVLV_TSF_S29_stealth_type
+					MVLV_TSF_S29_tactical_coordination_type
+					MVLV_TSF_S29_target_tracker_type
+					MVLV_TSF_S29_terrain_adapt_type
+			}
 			}
 			# MVLV_TSF_sp_slot_10 = {
 			# 	required = no
@@ -3756,5 +7698,122 @@ equipments = {
 		# 	MVLV_TSF_special_type_slot_3 = MVLV_TSF_ex_ammo_1
 		# 	MVLV_TSF_special_type_slot_4 = MVLV_TSF_ex_ammo_1
 		# }
+	
+		module_count_limit = {
+			category = MVLV_TSF_S29_active_defense_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ammo_feeder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_aux_thrusters_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ballistic_predictor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_beta_warning_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_capacitor_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_combat_recorder_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_command_support_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_cooling_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_damage_control_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_ecm_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_emergency_boost_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_extended_sortie_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_field_maintenance_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_fuel_optimizer_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_gyro_stabilizers_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_hydraulics_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_jump_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_melee_assist_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_multi_target_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_overclock_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_pilot_escape_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_power_supply_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_redundant_controls_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_spare_parts_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_stealth_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_tactical_coordination_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_target_tracker_type
+			count < 2
+		}
+		module_count_limit = {
+			category = MVLV_TSF_S29_terrain_adapt_type
+			count < 2
+		}
 	}
 }

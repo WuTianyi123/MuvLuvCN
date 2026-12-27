@@ -1,0 +1,1014 @@
+technologies = {
+
+	MVLV_S30_mobility_base = {
+		research_cost = 1.0
+		start_year = 1939
+		dependencies = {
+			MVLV_research_basic_engine = 1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 17
+				y = 6
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		path = {
+			leads_to_tech = MVLV_S30_mobility_thrust_1
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = MVLV_S30_mobility_maneuver_1
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_mobility_thrust_1 = {
+		research_cost = 1.3
+		start_year = 2000
+		enable_equipment_modules = {
+			MVLV_TSF_S29_aux_thrusters_1
+			MVLV_TSF_S29_emergency_boost_1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 4
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_mobility_thrust_2
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_mobility_thrust_2 = {
+		research_cost = 1.6
+		start_year = 2005
+		enable_equipment_modules = {
+			MVLV_TSF_S29_aux_thrusters_2
+			MVLV_TSF_S29_emergency_boost_2
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 7
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_mobility_thrust_3
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_mobility_thrust_3 = {
+		research_cost = 2.0
+		start_year = 2007
+		enable_equipment_modules = {
+			MVLV_TSF_S29_aux_thrusters_3
+			MVLV_TSF_S29_emergency_boost_3
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 10
+			}
+		}
+	}
+
+	MVLV_S30_mobility_maneuver_1 = {
+		research_cost = 1.3
+		start_year = 2000
+		enable_equipment_modules = {
+			MVLV_TSF_S29_jump_assist_1
+			MVLV_TSF_S29_terrain_adapt_1
+			MVLV_TSF_S29_gyro_stabilizers_1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 4
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_mobility_maneuver_2
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_mobility_maneuver_2 = {
+		research_cost = 1.6
+		start_year = 2005
+		enable_equipment_modules = {
+			MVLV_TSF_S29_jump_assist_2
+			MVLV_TSF_S29_terrain_adapt_2
+			MVLV_TSF_S29_gyro_stabilizers_2
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 7
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_mobility_maneuver_3
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_mobility_maneuver_3 = {
+		research_cost = 2.0
+		start_year = 2006
+		enable_equipment_modules = {
+			MVLV_TSF_S29_jump_assist_3
+			MVLV_TSF_S29_terrain_adapt_3
+			MVLV_TSF_S29_gyro_stabilizers_3
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 10
+			}
+		}
+	}
+
+	MVLV_S30_combat_base = {
+		research_cost = 1.0
+		start_year = 1934
+		dependencies = {
+			MVLV_research_basic_sensor_system = 1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 17
+				y = 16
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		path = {
+			leads_to_tech = MVLV_S30_combat_targeting_1
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = MVLV_S30_combat_coordination_1
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_combat_targeting_1 = {
+		research_cost = 1.3
+		start_year = 2000
+		enable_equipment_modules = {
+			MVLV_TSF_S29_target_tracker_1
+			MVLV_TSF_S29_multi_target_1
+			MVLV_TSF_S29_ballistic_predictor_1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 14
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_combat_targeting_2
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_combat_targeting_2 = {
+		research_cost = 1.6
+		start_year = 2002
+		enable_equipment_modules = {
+			MVLV_TSF_S29_target_tracker_2
+			MVLV_TSF_S29_multi_target_2
+			MVLV_TSF_S29_ballistic_predictor_2
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 17
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_combat_targeting_3
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_combat_targeting_3 = {
+		research_cost = 2.0
+		start_year = 2006
+		enable_equipment_modules = {
+			MVLV_TSF_S29_target_tracker_3
+			MVLV_TSF_S29_multi_target_3
+			MVLV_TSF_S29_ballistic_predictor_3
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 20
+			}
+		}
+	}
+
+	MVLV_S30_combat_coordination_1 = {
+		research_cost = 1.3
+		start_year = 2000
+		enable_equipment_modules = {
+			MVLV_TSF_S29_tactical_coordination_1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 14
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_combat_coordination_2
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_combat_coordination_2 = {
+		research_cost = 1.6
+		start_year = 2004
+		enable_equipment_modules = {
+			MVLV_TSF_S29_tactical_coordination_2
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 17
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_combat_coordination_3
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_combat_coordination_3 = {
+		research_cost = 2.0
+		start_year = 2006
+		enable_equipment_modules = {
+			MVLV_TSF_S29_tactical_coordination_3
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 20
+			}
+		}
+	}
+
+	MVLV_S30_protection_base = {
+		research_cost = 1.0
+		start_year = 1939
+		dependencies = {
+			MVLV_research_basic_armor = 1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 17
+				y = 26
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		path = {
+			leads_to_tech = MVLV_S30_protection_active_1
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = MVLV_S30_protection_survival_1
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_protection_active_1 = {
+		research_cost = 1.3
+		start_year = 2000
+		enable_equipment_modules = {
+			MVLV_TSF_S29_ecm_1
+			MVLV_TSF_S29_active_defense_1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 24
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_protection_active_2
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_protection_active_2 = {
+		research_cost = 1.6
+		start_year = 2001
+		enable_equipment_modules = {
+			MVLV_TSF_S29_ecm_2
+			MVLV_TSF_S29_active_defense_2
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 27
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_protection_active_3
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_protection_active_3 = {
+		research_cost = 2.0
+		start_year = 2008
+		enable_equipment_modules = {
+			MVLV_TSF_S29_ecm_3
+			MVLV_TSF_S29_active_defense_3
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 30
+			}
+		}
+	}
+
+	MVLV_S30_protection_survival_1 = {
+		research_cost = 1.3
+		start_year = 2000
+		enable_equipment_modules = {
+			MVLV_TSF_S29_redundant_controls_1
+			MVLV_TSF_S29_damage_control_1
+			MVLV_TSF_S29_pilot_escape_1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 24
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_protection_survival_2
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_protection_survival_2 = {
+		research_cost = 1.6
+		start_year = 2000
+		enable_equipment_modules = {
+			MVLV_TSF_S29_redundant_controls_2
+			MVLV_TSF_S29_damage_control_2
+			MVLV_TSF_S29_pilot_escape_2
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 27
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_protection_survival_3
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_protection_survival_3 = {
+		research_cost = 2.0
+		start_year = 2006
+		enable_equipment_modules = {
+			MVLV_TSF_S29_redundant_controls_3
+			MVLV_TSF_S29_damage_control_3
+			MVLV_TSF_S29_pilot_escape_3
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 30
+			}
+		}
+	}
+
+	MVLV_S30_logistics_base = {
+		research_cost = 1.0
+		start_year = 1936
+		dependencies = {
+			MVLV_research_basic_back_hanger = 1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 17
+				y = 36
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		path = {
+			leads_to_tech = MVLV_S30_logistics_supplies_1
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = MVLV_S30_logistics_maintenance_1
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_logistics_supplies_1 = {
+		research_cost = 1.3
+		start_year = 2000
+		enable_equipment_modules = {
+			MVLV_TSF_S29_ammo_feeder_1
+			MVLV_TSF_S29_extended_sortie_1
+			MVLV_TSF_S29_fuel_optimizer_1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 34
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_logistics_supplies_2
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_logistics_supplies_2 = {
+		research_cost = 1.6
+		start_year = 2001
+		enable_equipment_modules = {
+			MVLV_TSF_S29_ammo_feeder_2
+			MVLV_TSF_S29_extended_sortie_2
+			MVLV_TSF_S29_fuel_optimizer_2
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 37
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_logistics_supplies_3
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_logistics_supplies_3 = {
+		research_cost = 2.0
+		start_year = 2008
+		enable_equipment_modules = {
+			MVLV_TSF_S29_ammo_feeder_3
+			MVLV_TSF_S29_extended_sortie_3
+			MVLV_TSF_S29_fuel_optimizer_3
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 40
+			}
+		}
+	}
+
+	MVLV_S30_logistics_maintenance_1 = {
+		research_cost = 1.3
+		start_year = 2000
+		enable_equipment_modules = {
+			MVLV_TSF_S29_field_maintenance_1
+			MVLV_TSF_S29_spare_parts_1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 34
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_logistics_maintenance_2
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_logistics_maintenance_2 = {
+		research_cost = 1.6
+		start_year = 2001
+		enable_equipment_modules = {
+			MVLV_TSF_S29_field_maintenance_2
+			MVLV_TSF_S29_spare_parts_2
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 37
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_logistics_maintenance_3
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_logistics_maintenance_3 = {
+		research_cost = 2.0
+		start_year = 2007
+		enable_equipment_modules = {
+			MVLV_TSF_S29_field_maintenance_3
+			MVLV_TSF_S29_spare_parts_3
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 40
+			}
+		}
+	}
+
+	MVLV_S30_energy_base = {
+		research_cost = 1.0
+		start_year = 1936
+		dependencies = {
+			MVLV_research_basic_engine = 1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 17
+				y = 46
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		path = {
+			leads_to_tech = MVLV_S30_energy_power_1
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = MVLV_S30_energy_performance_1
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_energy_power_1 = {
+		research_cost = 1.3
+		start_year = 2000
+		enable_equipment_modules = {
+			MVLV_TSF_S29_power_supply_1
+			MVLV_TSF_S29_capacitor_1
+			MVLV_TSF_S29_cooling_1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 44
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_energy_power_2
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_energy_power_2 = {
+		research_cost = 1.6
+		start_year = 2002
+		enable_equipment_modules = {
+			MVLV_TSF_S29_power_supply_2
+			MVLV_TSF_S29_capacitor_2
+			MVLV_TSF_S29_cooling_2
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 47
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_energy_power_3
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_energy_power_3 = {
+		research_cost = 2.0
+		start_year = 2007
+		enable_equipment_modules = {
+			MVLV_TSF_S29_power_supply_3
+			MVLV_TSF_S29_capacitor_3
+			MVLV_TSF_S29_cooling_3
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 50
+			}
+		}
+	}
+
+	MVLV_S30_energy_performance_1 = {
+		research_cost = 1.3
+		start_year = 2000
+		enable_equipment_modules = {
+			MVLV_TSF_S29_hydraulics_1
+			MVLV_TSF_S29_overclock_1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 44
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_energy_performance_2
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_energy_performance_2 = {
+		research_cost = 1.6
+		start_year = 2001
+		enable_equipment_modules = {
+			MVLV_TSF_S29_hydraulics_2
+			MVLV_TSF_S29_overclock_2
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 47
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_energy_performance_3
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_energy_performance_3 = {
+		research_cost = 2.0
+		start_year = 2006
+		enable_equipment_modules = {
+			MVLV_TSF_S29_hydraulics_3
+			MVLV_TSF_S29_overclock_3
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 50
+			}
+		}
+	}
+
+	MVLV_S30_special_base = {
+		research_cost = 1.0
+		start_year = 2000
+		dependencies = {
+			MVLV_research_basic_OS = 1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 17
+				y = 56
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		path = {
+			leads_to_tech = MVLV_S30_special_recon_1
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = MVLV_S30_special_tactics_1
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_special_recon_1 = {
+		research_cost = 1.3
+		start_year = 2007
+		enable_equipment_modules = {
+			MVLV_TSF_S29_stealth_1
+			MVLV_TSF_S29_beta_warning_1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 54
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_special_recon_2
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_special_recon_2 = {
+		research_cost = 1.6
+		start_year = 2007
+		enable_equipment_modules = {
+			MVLV_TSF_S29_stealth_2
+			MVLV_TSF_S29_beta_warning_2
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 57
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_special_recon_3
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_special_recon_3 = {
+		research_cost = 2.0
+		start_year = 2007
+		enable_equipment_modules = {
+			MVLV_TSF_S29_stealth_3
+			MVLV_TSF_S29_beta_warning_3
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 20
+				y = 60
+			}
+		}
+	}
+
+	MVLV_S30_special_tactics_1 = {
+		research_cost = 1.3
+		start_year = 2006
+		enable_equipment_modules = {
+			MVLV_TSF_S29_melee_assist_1
+			MVLV_TSF_S29_command_support_1
+			MVLV_TSF_S29_combat_recorder_1
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 54
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_special_tactics_2
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_special_tactics_2 = {
+		research_cost = 1.6
+		start_year = 2008
+		enable_equipment_modules = {
+			MVLV_TSF_S29_melee_assist_2
+			MVLV_TSF_S29_command_support_2
+			MVLV_TSF_S29_combat_recorder_2
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 57
+			}
+		}
+		path = {
+			leads_to_tech = MVLV_S30_special_tactics_3
+			research_cost_coeff = 1
+		}
+	}
+
+	MVLV_S30_special_tactics_3 = {
+		research_cost = 2.0
+		start_year = 2007
+		enable_equipment_modules = {
+			MVLV_TSF_S29_melee_assist_3
+			MVLV_TSF_S29_command_support_3
+			MVLV_TSF_S29_combat_recorder_3
+		}
+		categories = {
+			MVLV_tsf_tech
+			MVLV_tsf_module_tech
+		}
+		folder = {
+			name = MVLV_tsf_folder
+			position = {
+				x = 23
+				y = 60
+			}
+		}
+	}
+
+}

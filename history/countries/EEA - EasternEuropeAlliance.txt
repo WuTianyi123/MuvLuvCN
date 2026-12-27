@@ -209,6 +209,10 @@ if = {
 	}
 	set_technology = {
 		MVLV_research_basic_tsf_framework = 1
+		MVLV_research_engine_3 = 1
+		MVLV_research_OS_3 = 1
+		MVLV_research_armor_light_composite = 1
+		MVLV_research_integrated_sensor_2 = 1
 		MVLV_research_tsf_1_light_framework = 1
 		MVLV_research_tsf_1_heavy_framework = 1
 		MVLV_research_A6 = 1

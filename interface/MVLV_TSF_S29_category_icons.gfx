@@ -1,0 +1,147 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_aux_thrusters_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_aux_thrusters_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_emergency_boost_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_emergency_boost_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_jump_assist_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_jump_assist_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_terrain_adapt_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_terrain_adapt_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_gyro_stabilizers_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_gyro_stabilizers_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_target_tracker_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_target_tracker_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_multi_target_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_multi_target_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_ballistic_predictor_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_ballistic_predictor_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_tactical_coordination_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_tactical_coordination_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_ecm_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_ecm_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_active_defense_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_active_defense_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_redundant_controls_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_redundant_controls_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_damage_control_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_damage_control_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_pilot_escape_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_pilot_escape_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_ammo_feeder_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_ammo_feeder_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_field_maintenance_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_field_maintenance_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_spare_parts_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_spare_parts_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_fuel_optimizer_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_fuel_optimizer_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_extended_sortie_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_extended_sortie_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_power_supply_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_power_supply_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_capacitor_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_capacitor_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_cooling_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_cooling_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_hydraulics_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_hydraulics_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_overclock_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_overclock_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_stealth_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_stealth_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_beta_warning_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_beta_warning_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_melee_assist_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_melee_assist_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_command_support_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_command_support_1.dds"
+        legacy_lazy_load = no
+    }
+    spriteType = {
+        name = "GFX_EMI_MVLV_TSF_S29_combat_recorder_type"
+        textureFile = "gfx/interface/equipmentdesigner/TSF/specials/MVLV_TSF_S29_combat_recorder_1.dds"
+        legacy_lazy_load = no
+    }
+}
