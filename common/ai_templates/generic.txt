@@ -48,7 +48,7 @@ tsf_role = {
 #			weight = 1
 #			match_value = 10000
 			regiments = {
-				MVLV_tsf_battalion = 10
+				MVLV_tsf_battalion = 9
 			}
 			support = {
 				engineer = 1
@@ -722,7 +722,7 @@ diver = {
 #			weight = 1
 #			match_value = 10000
 			regiments = {
-				paratrooper = 10
+				paratrooper = 9
 			}
 			support = {
 				engineer = 1

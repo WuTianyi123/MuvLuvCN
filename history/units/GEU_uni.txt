@@ -2,11 +2,15 @@ division_template = {
 	name = "宇宙军轨道降下兵团"
 	division_names_group = MVLV_PAR_01
 	regiments = {
-		paratrooper= { x = 0 y = 0 }
-		paratrooper= { x = 0 y = 1 }
-		paratrooper= { x = 0 y = 2 }
-		paratrooper= { x = 1 y = 0 }
-		paratrooper= { x = 1 y = 1 }
+		paratrooper = { x = 0 y = 0 }
+		paratrooper = { x = 0 y = 1 }
+		paratrooper = { x = 0 y = 2 }
+		paratrooper = { x = 1 y = 0 }
+		paratrooper = { x = 1 y = 1 }
+		paratrooper = { x = 1 y = 2 }
+		paratrooper = { x = 2 y = 0 }
+		paratrooper = { x = 2 y = 1 }
+		paratrooper = { x = 2 y = 2 }
 	}
 }
 ##### OOB #####
