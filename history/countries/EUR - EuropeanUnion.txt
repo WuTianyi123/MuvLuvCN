@@ -380,6 +380,7 @@ if = {
 	load_oob = "MVLV_TSF"
 	load_oob = "MVLV_TSA"
 	load_oob = "MVLV_ASA"
+	load_oob = "unlock_paratroopers"
 	# set_naval_oob = "EUR_1999_navy" #海军テンプレート読み込み
 	add_to_war = {
 		targeted_alliance = UNI

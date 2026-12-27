@@ -263,6 +263,7 @@ if = {
 	load_oob = "MVLV_gunship"
 	load_oob = "MVLV_normal_rocket"
 	load_oob = "MVLV_TSF"
+	load_oob = "unlock_paratroopers"
 	add_to_war = {
 		targeted_alliance = UNI
 		enemy = BET
