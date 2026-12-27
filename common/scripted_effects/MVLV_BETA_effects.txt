@@ -1159,38 +1159,32 @@ BETA生产计算 = {
 # 	}
 # }
 运输船生产 = {
-	FROM = {
-		add_equipment_to_stockpile = {
-			type = convoy_1
-			amount = 100
-		}
+	add_equipment_to_stockpile = {
+		type = convoy_1
+		amount = 100
 	}
 }
 
 火车生产 = {
-	FROM = {
-		add_equipment_to_stockpile = {
-			type = train_equipment_2
-			amount = 10
-		}
+	add_equipment_to_stockpile = {
+		type = train_equipment_2
+		amount = 10
 	}
 }
 
 混成师团生产 = {
 	meta_effect = {
 		text = {
-			FROM = {
-				capital_scope = {
-					create_unit = {
-						division = "name = \"大型混成BETA师团\" division_template = \"大型混成BETA师团\" start_experience_factor = 0.5"
-						owner = PREV
-						count = [大型混成师团数量]
-					}
-					create_unit = {
-						division = "name = \"小型混成BETA师团\" division_template = \"小型混成BETA师团\" start_experience_factor = 0.5"
-						owner = PREV
-						count = [小型混成师团数量]
-					}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"大型混成BETA师团\" division_template = \"大型混成BETA师团\" start_experience_factor = 0.5"
+					owner = PREV
+					count = [大型混成师团数量]
+				}
+				create_unit = {
+					division = "name = \"小型混成BETA师团\" division_template = \"小型混成BETA师团\" start_experience_factor = 0.5"
+					owner = PREV
+					count = [小型混成师团数量]
 				}
 			}
 		}
@@ -1203,18 +1197,16 @@ BETA生产计算 = {
 BETA个体数较多时混成师团生产 = {
 	meta_effect = {
 		text = {
-			FROM = {
-				capital_scope = {
-					create_unit = {
-						division = "name = \"大型混成BETA师团\" division_template = \"大型混成BETA师团\" start_experience_factor = 0.5"
-						owner = PREV
-						count = [大型混成师团数量]
-					}
-					create_unit = {
-						division = "name = \"小型混成BETA师团\" division_template = \"小型混成BETA师团\" start_experience_factor = 0.5"
-						owner = PREV
-						count = [小型混成师团数量]
-					}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"大型混成BETA师团\" division_template = \"大型混成BETA师团\" start_experience_factor = 0.5"
+					owner = PREV
+					count = [大型混成师团数量]
+				}
+				create_unit = {
+					division = "name = \"小型混成BETA师团\" division_template = \"小型混成BETA师团\" start_experience_factor = 0.5"
+					owner = PREV
+					count = [小型混成师团数量]
 				}
 			}
 		}
@@ -1227,13 +1219,11 @@ BETA个体数较多时混成师团生产 = {
 侵攻师团生产 = {
 	meta_effect = {
 		text = {
-			FROM = {
-				capital_scope = {
-					create_unit = {
-						division = "name = \"BETA侵攻师团\" division_template = \"BETA侵攻师团\" start_experience_factor = 0.5"
-						owner = PREV
-						count = [侵攻师团数量]
-					}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"BETA侵攻师团\" division_template = \"BETA侵攻师团\" start_experience_factor = 0.5"
+					owner = PREV
+					count = [侵攻师团数量]
 				}
 			}
 		}

@@ -120,10 +120,8 @@ country_event = {
 	}
 	immediate = {
 		log = "开始刷火车和运输船"
-		FROM = {
-			运输船生产 = yes
-			火车生产 = yes
-		}
+		运输船生产 = yes
+		火车生产 = yes
 		country_event = {
 			id = mvlv_beta_production.3
 			days = 20
