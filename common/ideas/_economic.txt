@@ -86,15 +86,6 @@ ideas = {
 				has_war_support > 0.15
 				if = {
 					limit = {
-						original_tag = HUN
-						has_dlc = "Death or Dishonor"
-					}
-					NOT = {
-						has_idea = HUN_treaty_of_triannon
-					}
-				}
-				if = {
-					limit = {
 						has_defensive_war = no
 					}
 					has_war_support > 0.3
@@ -200,15 +191,6 @@ ideas = {
 					# 		}
 					# 	}
 					# }
-				}
-				if = {
-					limit = {
-						original_tag = HUN
-						has_dlc = "Death or Dishonor"
-					}
-					NOT = {
-						has_idea = HUN_treaty_of_triannon
-					}
 				}
 				if = {
 					limit = {
