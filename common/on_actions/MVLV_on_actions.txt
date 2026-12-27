@@ -105,7 +105,13 @@ on_actions = {
 					else = {
 						set_grand_doctrine = sea_lane_defense
 					}
-					set_grand_doctrine = orbital_descent
+					if = {
+						limit = { OR = { tag = JAP tag = CHI tag = EEA tag = SOV } }
+						set_grand_doctrine = special_forces_quality
+					}
+					else = {
+						set_grand_doctrine = special_forces_quantity
+					}
 				}
 			}
 		}
